@@ -85,7 +85,7 @@ The best free AI SEO tools are Google Search Console, Ahrefs Free and ChatGPT. G
 
 ## Limitations
 
-Not all of the tools below are AI tools. Google Search Console, Screaming Frog and Keyword Planner are definitely not AI tools. However, they are still often used within free SEO stacks as a base for data. The AI tools work better with the data from these. I have not personally tested all of these tools. The limits for each tool were taken from sources on each vendors’ website and recent guides. In a few places there is some discrepancy in the limits given in each guide. Where there is, I will note this.
+Not all of the tools below are AI tools. Google Search Console, Screaming Frog and Keyword Planner are definitely not AI tools. However, they are still often used within free SEO stacks as a base for data. The AI tools work better with the data from these. I use Google Search Console and Ahrefs myself, and the screenshots in those two sections are from my own accounts. I have not personally tested the other tools. Last updated: December 7, 2026. The limits for each tool were taken from sources on each vendors’ website and recent guides. In a few places there is some discrepancy in the limits given in each guide. Where there is, I will note this.
 
 ## The Best Free AI Tools for SEO at a Glance
 
@@ -119,7 +119,15 @@ Ahrefs Free can only be used for sites that you own. Therefore, competitor resea
 
 A good place to start is Google Search Console. It will allow you to understand queries that your site is appearing for, and gives data on clicks, impressions, average positions and indexing issues. There is no limit on use from Dupple, however within performance reports, there is a maximum of 1000 rows. Large sites may be limited.
 
-Google Search Console is not an AI tool. However, in August 2026, Google rolled out Generative AI Performance Reports. These give you data on impressions from AI Overviews and AI Mode. There is no data on clicks. This information is from just 1 source, you should check directly in your account. You can sign up [here](https://search.google.com/search-console/about).
+Google Search Console is not an AI tool. However, in August 2026, Google rolled out Generative AI Performance Reports. These give you data on impressions from AI Overviews and AI Mode. This information is from just 1 source, you should check directly in your account. You can sign up [here](https://search.google.com/search-console/about).
+
+I use Google Search Console to track this site. This is my Performance report for the last 3 months, taken on December 7, 2026. It shows 95 clicks, 16.7K impressions, an average CTR of 0.6% and an average position of 31.5. The chart is useful for spotting problems fast. My impressions went up through October and early November, then dropped sharply around November 19 and 20. The report also says ‘Last update: 4 hours ago’, so the data is not live.
+
+![My Google Search Console Performance report for aitoolvise.com, last 3 months: 95 clicks, 16.7K impressions, 0.6% CTR, average position 31.5](../../assets/best-tools/best-free-ai-tools-for-seo-search-console.webp)
+
+The Generative AI features report is labelled Beta in my account. For the same 3 months it showed 4 clicks, 487 impressions and a 0.8% CTR, with a Top pages table. So the report did show clicks for me. My numbers are small, so I would not read much into them.
+
+![My Google Search Console Generative AI features report (Beta): 4 clicks, 487 impressions, 0.8% CTR](../../assets/best-tools/best-free-ai-tools-for-seo-gsc-ai-report.webp)
 
 Google’s own free SEO tools include Search Console and Keyword Planner. [Geotoolbox](https://geotoolbox.ai/blog/best-free-seo-tools.md) also lists Google Trends, PageSpeed Insights and the Rich Results Test as free.
 
@@ -130,6 +138,10 @@ Previously known as Ahrefs Webmaster Tools. You can perform a Site Audit on each
 To get started on the paid tools, you can get the Starter package for $29 per month (Dupple). This allows tracking of 50 keywords. RightBlogger also states that there is an AI visibility checker with no sign up required. I did not test this.
 
 People also search for the Ahrefs traffic checker. I did not check the limits of that separate tool, so I have not covered it here. Ahrefs Free is the version I have covered, and it is for your own verified sites.
+
+I use Ahrefs for keyword research. This screenshot is the Keywords Explorer in my own account, taken on July 30, 2026. Keywords Explorer is not part of the free tool described above, so my account was not on the free plan. You type in keywords or ask Ahrefs AI to suggest seed keywords, choose a country (I chose Pakistan) and search. A usage panel showed 415 of 1,000 credits used, with usage resetting on 12 August. It said the first 1,000 credits are included in the subscription plan. I took this in July 2026, so please check Ahrefs for the current limits. The Ahrefs Free limits listed above come from other sources, not from my own use.
+
+![Ahrefs Keywords Explorer in my account, July 30, 2026: keyword box, Pakistan selected, usage panel showing 415 of 1,000 credits used](../../assets/best-tools/best-free-ai-tools-for-seo-ahrefs-keywords.webp)
 
 ## Semrush Free Account
 
@@ -235,7 +247,7 @@ You are limited with free competitor data. With Semrush Free and Ubersuggest, yo
 
 Overall, I would get started with Google Search Console and Ahrefs Free. If you want to add content writing, try a free chatbot. Once you want further in depth audits, add Screaming Frog. The other tools can be used for quick checks.
 
-Limits and prices were checked in November 2026. Some discrepancies with guides were found. Please double check prices and limits with each vendors’ site. More lists and reviews can be found on our [AI Tool Vise homepage](/).
+Limits and prices were checked in November 2026. Last updated: December 7, 2026. Some discrepancies with guides were found. Please double check prices and limits with each vendors’ site. More lists and reviews can be found on our [AI Tool Vise homepage](/).
 
 ## Affiliate Disclosure
 
