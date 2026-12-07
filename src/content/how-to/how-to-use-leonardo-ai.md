@@ -31,21 +31,21 @@ faq:
   - question: "How to use Leonardo AI in Canva?"
     answer: "Canva has a Leonardo.Ai application. Unfortunately I was unable to access Canva’s settings page so could not confirm procedures. Refer to Canva’s help section for up-to-date information."
   - question: "How to use Leonardo AI for free unlimited?"
-    answer: "Whilst I did not locate a free unlimited version, Dupple states that some models offer free, limited ‘casual’ output. Exercise caution when using sites offering free unlimited access."
+    answer: "Whilst I did not locate a free unlimited version, Dupple states that some models offer unlimited relaxed-pace output on paid plans. Exercise caution when using sites offering free unlimited access."
   - question: "How to use Leonardo AI for free?"
-    answer: "Register on leonardo.ai and log in. You can then use your 150 daily tokens. Free outputs are shared online. Again, certain features are not freely accessible."
+    answer: "Register on leonardo.ai and log in. You can then use your 150 daily tokens. Free outputs are shared online. Again, certain features are not freely accessible. My free download had no watermark."
   - question: "How to use Leonardo AI to generate images?"
     answer: "Select ‘Create’, enter a prompt, choose an AI and click ‘Generate’. Subsequently, alter prompts incrementally."
   - question: "How to use the Leonardo AI Canvas editor?"
     answer: "Canvas is used to further edit already produced outputs. Apart from inpainting and outpainting, Dupple mentions that Canvas can be used for sketch-to-image. Initially, highlight a small section of the image and enter a prompt detailing the desired alteration. Output can then be generated. I have not tested this."
   - question: "How to use Leonardo AI unlimited?"
-    answer: "Limited ‘casual’ output for selected models is an unlimited feature, but it requires a paid subscription (Dupple). Note that this is not available on the free version."
+    answer: "Relaxed-pace output for selected models is an unlimited feature, but it requires a paid subscription (Dupple). Note that this is not available on the free version."
   - question: "How to use Leonardo AI in Canva Business?"
     answer: "Unfortunately, I was unable to confirm this. Please see Canva’s help section to discover which Canva subscriptions include access to the Leonardo.Ai application."
   - question: "Is there a Leonardo AI app?"
     answer: "Yes. For iPhone and iPad devices, the Leonardo.Ai – Image Generator application is freely available to download. In-app purchases can then be made. I was unable to confirm whether there is also an Android application. Please check the Google Play store."
   - question: "How to use the Leonardo AI upscaler?"
-    answer: "Launch the Universal Upscaler. Upload an image and select a style, magnification level and degree of creativity. Finally, click ‘Upscale’. According to Leonardo.Ai’s help section, outputs can only be magnified by a maximum of 2x and will be in JPEG format. Dupple does not agree with this, so I prefer to rely upon information provided on Leonardo.Ai’s page."
+    answer: "Launch the Universal Upscaler. Upload an image and select a style, magnification level and degree of creativity. Finally, click ‘Upscale’. According to Leonardo.Ai’s help section, outputs can only be magnified by a maximum of 2x and will be in JPEG format. Dupple does not agree with this, so I prefer to rely upon information provided on Leonardo.Ai’s page. On my free account the upscaler showed a 5MP limit and a cost of 18 tokens."
   - question: "How to use Leonardo AI for beginners?"
     answer: "Register for a free subscription. Formulate simple prompts and alter variables individually. Furthermore, view Leonardo’s ‘Leonardo 101’ YouTube videos. I did not do this."
   - question: "How do I sign up for Leonardo AI?"
@@ -83,13 +83,15 @@ Whilst I haven’t personally tested all functions, information is taken from Le
 
 ## Limitations of This Guide
 
-As mentioned previously, free tokens run out fast. Premium models and videos particularly consume tokens rapidly. Free image production is open-source. Plan and price information varies between sources. Furthermore, I was unable to access certain supplier sites and therefore some functions (for example, Canva integration and Motion) are not described in great detail.
+I tested the free plan myself on December 6, 2026. I have not tested the paid plans, Canvas, image-to-video or the Canva integration. As mentioned previously, free tokens run out fast. Premium models and videos particularly consume tokens rapidly. Free image production is public. Plan and price information varies between sources. Furthermore, I was unable to access certain supplier sites and therefore some functions (for example, Canva integration and Motion) are not described in great detail.
+
+Last updated: December 6, 2026.
 
 ## Leonardo AI at a Glance
 
 | Item | What I found |
 |---|---|
-| Free plan | 150 tokens/day. Open-source. |
+| Free plan | 150 tokens/day. Public. |
 | Paid plans | Essential, Premium and Ultimate. |
 | Web price | $12, $30 and $60 per month (Dupple) |
 | App price | $15.99, $39.99 and $79.99 per month (App Store). |
@@ -100,7 +102,7 @@ As mentioned previously, free tokens run out fast. Premium models and videos par
 
 Leonardo works on a token basis. The number of tokens required will depend on the model, and any additional functions, alongside the image size. Free users receive 150 tokens daily, replenished every 24 hours (Leonardo help page). One third party blog states that this refresh occurs at midnight UTC and that free tokens cannot be banked. However, I could not locate this on Leonardo’s site.
 
-Examples of token requirements are given on Leonardo’s tokens page. Standard 768x768 image = 1 token. Alchemy images range in token requirement from 8 to 16, dependent upon settings. Upscalers = 5 tokens and Alchemy Upscaler = 8. Background eraser = 2. Again, this table does not include video tokens. An approximate figure for Motion tokens is between 25 and 50. This is also an approximation.
+Examples of token requirements are given on Leonardo’s tokens page. Standard 768x768 image = 1 token. Alchemy images range in token requirement from 8 to 16, dependent upon settings. Upscalers = 5 tokens and Alchemy Upscaler = 8. Background eraser = 2. Again, this table does not include video tokens. An approximate figure for Motion tokens is between 25 and 50. This is also an approximation. In my own test, the default image in the app cost 8 tokens, not 1, and the video option showed 90 tokens, so please plan around the cost shown in the app.
 
 ## Step-by-Step: How to Use Leonardo AI
 
@@ -110,13 +112,33 @@ Below is a step-by-step guide to using Leonardo AI.
 
 Visit [leonardo.ai](https://leonardo.ai/). Registration can be completed using Google, Apple or email (Dupple). Log in using the same method. I have not investigated if there are further login methods.
 
+![Leonardo AI create page on a free account: prompt box, tool tabs and the My Plan panel showing 150 of 150 tokens](../../assets/how-to/leonardo-ai-create-page.webp)
+
+After I logged in with my email, the home screen had a prompt box with tabs for Agent (Beta), Image, Video, Audio, 3D and Upscaler. The My Plan panel showed Free, with 150 of 150 fast tokens. I could also see premade templates, each with a Remix option, which is a quick way to start from an existing idea.
+
 ### Write a short prompt and pick a model
 
 Type in your concept. Dupple advises initially using either Lucid Origin or Phoenix. Lucid Origin is suitable for Full HD and text-based images. Firstly, produce a basic prompt such as ‘sunset ruined castle’ and then add further detail.
 
+![Leonardo AI model list on a free account with Auto Image marked Included in Free](../../assets/how-to/leonardo-ai-model-settings.webp)
+
+On my free account, the model picker showed Auto Image marked ‘Included in Free’. It is a preset that chooses a model for your prompt. Other models in the list included Ideogram 4.6, MAI Image 2.7, Seedream 5.5 and MiniMax H3 Image. Leonardo’s pricing page lists free model access as ‘Auto Only’, so I did not try the others. The default settings were 1:1 at 1024x1024, 1 image, with a Private Mode switch.
+
+There is also an auto prompt generator. I found this an impressive feature, because it can enhance your prompt and give better results. It is the sparkle button next to Generate. When I clicked it, the menu showed New Random Prompt, Improve Prompt and Describe With AI (upload an image and it writes a description).
+
+![Leonardo AI home screen on a free account: the sparkle button menu with New Random Prompt, Improve Prompt and Describe With AI](../../assets/how-to/leonardo-ai-prompt-tools.webp)
+
 ### Generate, then change one thing at a time
 
 Click ‘Generate’. Assess the generated images. Further details can then be added or excluded using the negative prompt area. Altering one function at a time is the simplest way to analyse effects. Greater resolution, larger batches and premium models will all require more tokens (Dupple).
+
+![My first Leonardo AI image: a ruined castle at sunset made by Lucid Origin, balance 142 tokens](../../assets/how-to/how-to-use-leonardo-ai-first-image.webp)
+
+My first image cost 8 tokens, so my balance went from 150 to 142. Auto Image picked Lucid Origin for it. The prompt started: ‘A ruined stone castle on a rocky hill at sunset, long shadows, drifting mist in the valley, warm…’.
+
+![My second Leonardo AI image: a soldier facing an army made by Seedream 5.0 Flash, balance 122 tokens](../../assets/how-to/leonardo-ai-second-image-cost.webp)
+
+My second image, a soldier facing an army, cost 20 tokens (142 to 122). This time Auto Image picked Seedream 5.0 Flash. I thought the cost depended on how complex the image is, with more characters and detail costing more. The model changed too, so I cannot say which one caused the difference.
 
 ### Refine, upscale or animate
 
@@ -124,40 +146,60 @@ Click on an image to edit it. Editing functions include upscaling, background er
 
 ### Download or keep it private
 
-By default, downloads are in JPG format. An erased background image is transparent and downloads as a PNG (VideoProc). Free plan outputs are open-source (see below for information on selling images).
+By default, downloads are in JPG format. An erased background image is transparent and downloads as a PNG (VideoProc). Free plan outputs are public (see below for information on selling images). I downloaded a free image and there was no watermark on it. There is also a Private Mode button on the generation screen, so you can choose to keep a generation public or private. The pricing page lists free creations as ‘Public’, so I am not sure how the button behaves on a free account. I did not test it.
+
+## What I Tried With Leonardo AI
+
+I tested these on a free account on December 6, 2026, in my browser from Pakistan.
+
+| Test | What I used | Tokens |
+|---|---|---|
+| Image 1: ruined castle at sunset | Auto Image (it chose Lucid Origin), 1024x1024, 1 image | 8 |
+| Image 2: soldier facing an army | Auto Image (it chose Seedream 5.0 Flash), 1024x1024, a small image under the prompt that looks like a reference image | 20 |
+| Upscale | Upscaler Pro, Precise, 2x, output 2048x2048 (4.1MP) | 18 |
+| One video (cost on the button) | Auto Video, 6 seconds, 16:9 | 90 |
+| One audio generation (cost on the button) | Music, 1 minute | 700 |
+
+A few things I noticed:
+
+- Auto Image chose a different model each time, and the token cost was different each time.
+- The free download had no watermark.
+- Leonardo’s pricing page lists free model access as ‘Auto Only’ and free creations as ‘Public’, although my account also showed a Private Mode button.
+- My free tokens counted down to 5:00 AM my time in Pakistan, which is midnight UTC. That matches the third party blog mentioned above. It is one account, so please check yours.
+- The video and audio numbers are the costs on the Generate button. Audio at 700 tokens is more than a whole free day (150). One video at 90 tokens fits inside a free day, but I did not confirm that a free account can run it.
+- On the Video and Audio screens a banner said ‘You’re out of tokens!’ although my counter read 122. I do not know why it showed.
+- The sparkle button next to Generate opens the auto prompt generator (New Random Prompt, Improve Prompt, Describe With AI).
 
 ## How to Use Leonardo AI for Free
 
-Register for a free account and utilise the 150 free tokens daily. As noted above, this constitutes the free plan. Free outputs are open-source and there is one personal portfolio (Dupple). Certain premium models and functions are additionally restricted.
+Register for a free account and utilise the 150 free tokens daily. As noted above, this constitutes the free plan. Free outputs are public and there is one personal portfolio (Dupple). Certain premium models and functions are additionally restricted.
 
 ### Is there a free unlimited plan?
 
-No. According to Dupple, only specific models can produce unlimited (‘loose’) images and specific models can produce unlimited (‘loose’) video – however both of these are part of paid plans. If you encounter a site offering free unlimited Leonardo AI, I would be cautious.
+No. According to Dupple, only specific models can produce unlimited (relaxed-pace) images and specific models can produce unlimited (relaxed-pace) video – however both of these are part of paid plans. If you encounter a site offering free unlimited Leonardo AI, I would be cautious.
 
 ## Leonardo AI Plans and Prices
 
-The following information is sourced from Dupple (October 2026). Prices are monthly and exclude tax:
+I opened Leonardo’s own pricing page on December 6, 2026, and it showed $12, $30 and $60 a month, ex. tax, which matches the table below. The rest of this information is sourced from Dupple (October 2026). Prices are monthly and exclude tax:
 
 | Plan | Price | Tokens | Notes |
 |---|---|---|---|
-| Free | $0 | 150/day | Open-source |
+| Free | $0 | 150/day | Public |
 | Essential | $12 per month | 8,500/month | Private outputs |
-| Premium | $30 per month | 25,000/month | Loose image production on specific models |
-| Ultimate | $60 per month | 60,000/month | As above, but also loose video production on specific models |
+| Premium | $30 per month | 25,000/month | Relaxed-pace image production on specific models |
+| Ultimate | $60 per month | 60,000/month | As above, but also relaxed-pace video production on specific models |
 
 Yearly subscriptions offer up to 20% discounts. Older articles refer to these plans as Apprentice, Artisan and Maestro. As the prices remain identical, this appears to be a rebranding exercise. Again, I could not find any official Leonardo notification regarding this.
 
 Prices for the Leonardo iPhone and iPad app are greater. The App Store describes the Essential, Premium and Ultimate plans as costing $15.99, $39.99 and $79.99 per month respectively. Clearly, these differ from web prices. Always ensure that you check the displayed price prior to payment. Additionally, Leonardo allows users to purchase additional tokens which are perpetual, but require an active subscription (Leonardo help page).
 
-![Leonardo AI plans and token costs: Free 150 a day, Essential, Premium and Ultimate](../../assets/how-to/how-to-use-leonardo-ai-plans.webp)
+![Leonardo AI pricing page screenshot taken December 6, 2026: Free, Essential, Premium and Ultimate plans](../../assets/how-to/how-to-use-leonardo-ai-plans.webp)
 
 ## How to Use the Leonardo AI Canvas Editor
 
 Canvas is an image-editing function. Dupple identifies three primary uses – inpainting (re-producing a selected section), outpainting (extending an image) and sketch-to-image (converting a hand-drawn image to digital). One token is charged for each edited image (tokens page).
 
 Although I have not tested this function myself, VideoProc mentions Canvas but does not provide instructions. Therefore, I am unable to demonstrate detailed guidance. Nevertheless, a good initial approach is to select a small segment and enter relevant information. Then, re-produce that segment.
-
-![Leonardo AI steps: prompt, generate, refine in Canvas, upscale](../../assets/how-to/how-to-use-leonardo-ai-steps.webp)
 
 ## How to Edit Your Photo With Leonardo AI
 
@@ -169,15 +211,25 @@ Bear in mind that if you are editing photographs of people then I have not inves
 
 Leonardo has a Universal Upscaler. It can be accessed from the toolbar and/or the left-hand menu (Leonardo help page). Upload a base image and click ‘Confirm’. Select an upscaler type, magnification factor and strength. Finally, click ‘Upscale’.
 
+![Leonardo AI upscaler on a free account: Upscaler Pro, Precise or Creative type, 3x multiplier and a 5MP limit warning](../../assets/how-to/leonardo-ai-upscaler-free-limit.webp)
+
+When I opened the upscaler on my free account, I saw an Upscaler Pro menu, a Precise or Creative type, a multiplier slider and a ‘Fix AI Image Artifacts’ checkbox. It showed a warning: ‘Free accounts can upscale images up to 5MP.’ At 3x, my 1024x1024 image would be about 9.4MP (my arithmetic), so the Upscale button was greyed out. At 2x, the screen showed an output of 2048x2048 (4.1MP), which is under the limit, and the Upscale button showed 18 tokens.
+
+![Leonardo AI upscaler at 2x: Upscaler Pro, Precise, output 2048x2048 4.1MP, Upscale button showing 18 tokens](../../assets/how-to/leonardo-ai-upscale-cost.webp)
+
+Leonardo’s help page says the maximum is 2x and lists 5 tokens. The 2x limit matches what I saw for free accounts, but the 5 tokens does not match the 18 on my screen. The help page may be out of date or describe a different upscaler. Trust what your own screen shows.
+
 Additional information from this page:
 
 Magnification factors are increased in 0.25x increments from 1.00x. Currently, the maximum magnification is 2x. Strength relates to the level of innovation in produced images. Lower values mean greater similarity to your original. You can upload images in JPEG, PNG and WebP formats. Outputs are in JPEG. Token costs are not specified on the help page. However, the tokens page does indicate that Upscalers cost 5 tokens. Dupple notes that it did not identify an in-built upscaler function. This is contrary to Leonardo’s own page. I prefer to rely on Leonardo’s information in this instance.
 
 ## How to Make Videos From Images in Leonardo AI
 
-Leonardo can in fact produce video. Dupple explains that an image can be animated or a video can be generated using Leonardo’s Motion 1.0 and 2.0, or other models including Veo 3.1, Kling and Sora 2. All these alternative models charge for usage.
+Leonardo can in fact produce video. Dupple explains that an image can be animated or a video can be generated using Leonardo’s Motion 1.0 and 2.0, or other models including Veo 3.1 and Kling. Dupple also lists Sora 2, but OpenAI says it discontinued Sora’s web and app experiences in April 2026, so check the model list in your own account. All these alternative models charge for usage.
 
-To attempt this with your own photo, upload it as a base image and then select a video function. Again, VideoProc does not provide guidance on Motion. Nor have I tested this. For more advanced video functionality, please see my [Runway how to use](/how-to/how-to-use-runway/) article, together with my [Runway versus Sora](/compare/runway-vs-sora/) comparison. My [Kling AI pricing review](/reviews/kling-ai-pricing-review/) also covers one of the third party models.
+To attempt this with your own photo, upload it as a base image and then select a video function. On my free account there was a Video tab next to Image, and one video showed a cost of 90 tokens on the Generate button (Auto Video, 6 seconds, 16:9, 1344x768). I did not confirm whether a free account can run it.
+
+![Leonardo AI video tab on a free account: Auto Video, 6 seconds, 16:9, Generate button showing 90 tokens](../../assets/how-to/leonardo-ai-video-cost.webp) Again, VideoProc does not provide guidance on Motion. Nor have I tested this. For more advanced video functionality, please see my [Runway how to use](/how-to/how-to-use-runway/) article, together with my [Runway versus Sora](/compare/runway-vs-sora/) comparison. My [Kling AI pricing review](/reviews/kling-ai-pricing-review/) also covers one of the third party models.
 
 ## How to Use Leonardo AI in Canva
 
@@ -199,7 +251,7 @@ Should you be deciding between image AI’s, my [how to use Midjourney](/how-to/
 
 ### Can you sell AI-generated images?
 
-According to Leonardo’s help page, subscribers – both free and paid – can download outputs for business purposes, subject to its Terms of Service. Privacy and ownership differ for free and paid users. Paid members can activate a private mode and fully retain ownership. Free plan users have outputs which are open-source. Leonardo reserves ownership of these, although other users are granted a licence to utilise them in accordance with the permitted extent (Leonardo help page). Dupple confirms that this applies to the free version too. Namely, a non-exclusive, non-paid licence is provided, with Leonardo maintaining ownership.
+According to Leonardo’s help page, subscribers – both free and paid – can download outputs for business purposes, subject to its Terms of Service. Privacy and ownership differ for free and paid users. Paid members can activate a private mode and fully retain ownership. Free plan users have outputs which are public. Leonardo reserves ownership of these, although other users are granted a licence to utilise them in accordance with the permitted extent (Leonardo help page). Dupple confirms that this applies to the free version too. Namely, a non-exclusive, non-paid licence is provided, with Leonardo maintaining ownership.
 
 However, one third party blog states that free outputs contain a watermark and are not licenced for business purposes. As this differs from Leonardo’s information I would favour Leonardo’s guidance. Please always consult terms of service if intending to sell goods.
 
@@ -215,7 +267,7 @@ Alongside the 150 free tokens per day, there are other free image AIs. However, 
 
 I would first register for the free plan. Over a few days I would experiment with prompts and the Canvas editor. Subsequently, having identified my requirements, I would investigate paid plans. Always initially check prices on Leonardo’s website.
 
-Plan and price information was verified in November 2026. Discrepancies between sources were identified. Please cross-check all information on Leonardo’s site. Additional ‘how to’ articles are available from the [AI Tool Vise homepage](/).
+Plan and price information was verified in December 2026. Discrepancies between sources were identified. Please cross-check all information on Leonardo’s site. Additional ‘how to’ articles are available from the [AI Tool Vise homepage](/).
 
 ## Affiliate Disclosure
 
