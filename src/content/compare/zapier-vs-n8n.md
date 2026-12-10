@@ -46,7 +46,7 @@ faq:
   - question: "Zapier vs n8n comparison: how do they stack up?"
     answer: "Zapier wins on ease, app count and support. n8n wins on value at volume, AI agents and data control. One hands-on test scored n8n 4.2 and Zapier 3.8 out of 5. That's one tester."
   - question: "Zapier vs n8n free: which has the better free plan?"
-    answer: "Zapier, if you stay in the cloud. It gives 100 tasks a month. n8n Cloud only has a 14-day trial. Its free route is self-hosting, which needs a server and upkeep."
+    answer: "Zapier, if you stay in the cloud. It gives 100 tasks a month and two-step Zaps only. n8n Cloud only has a 14-day trial with 1,000 executions. Its free route is self-hosting, which needs a server and upkeep."
   - question: "Zapier or n8n: which should I choose?"
     answer: "Zapier if you want it working today and don't code. n8n if you have a technical person, high volume or privacy needs. Many teams start on Zapier and move later."
   - question: "N8n vs Zapier vs IFTTT: is IFTTT worth it?"
@@ -56,7 +56,7 @@ faq:
   - question: "N8n Zapier alternative: what else is there?"
     answer: "Make, Activepieces, Power Automate and Lindy come up most. Activepieces has a free self-host option. I covered several in my no-code roundup. I haven't tested them all."
   - question: "Zapier vs n8n pricing: how do they compare?"
-    answer: "Zapier Professional starts at $19.99 a month on yearly billing. n8n Starter is $20 yearly with 2,500 executions. The meter differs: tasks per step on Zapier, whole runs on n8n."
+    answer: "Zapier Professional starts at $19.99 a month on yearly billing ($29.99 monthly). n8n Starter is $20 yearly ($24 monthly) with 2,500 executions. The meter differs: tasks per step on Zapier, whole runs on n8n."
   - question: "N8n vs Zapier vs LangChain: how do they differ?"
     answer: "LangChain is a coding framework for LLM apps. n8n and Zapier are automation platforms. Some teams use LangChain for reasoning and n8n for triggers. If you can't code, skip LangChain."
   - question: "Is n8n really free?"
@@ -78,7 +78,7 @@ draft: false
 
 **Zapier vs n8n is a question about who builds the workflows.** Zapier is the easier one, with a free plan and the most apps. n8n is usually cheaper at volume, and it can be self-hosted. Zapier starts at $19.99 a month on yearly billing. n8n Cloud starts at $20. But the sticker price isn't the catch. The meter is. Zapier counts every action step. n8n counts every run.
 
-I spent a while on this one because the sources disagree. App counts, plan limits and even the free plan's rules differ from page to page. So I'll flag what I'm sure of and what I'm not. I haven't run both tools side by side for months, so this comes from vendor pages and hands-on comparisons, not from my own test logs.
+I spent a while on this one because the sources disagree. App counts, plan limits and even the free plan's rules differ from page to page. So I'll flag what I'm sure of and what I'm not. I have not built workflows in both tools, so this comes from vendor pages and hands-on comparisons, not from my own test logs. On December 11, 2026 I did open a Zapier account and an n8n trial and took screenshots of their plan pages. They are shown below. Last updated: December 11, 2026.
 
 ![Zapier vs n8n 2026 comparison: Zapier is easier, n8n is cheaper at volume](../../assets/compare/zapier-vs-n8n.webp)
 
@@ -88,8 +88,8 @@ I spent a while on this one because the sources disagree. App counts, plan limit
 |---|---|---|
 | Best for | Non-technical teams, quick wins | Technical teams, high volume |
 | Billing unit | Task (each successful action step) | Execution (one full workflow run) |
-| Free plan | Yes, 100 tasks a month | No cloud free plan, 14-day trial. Self-hosting is free |
-| Paid cloud from | $19.99 a month, billed yearly | $20 a month, billed yearly |
+| Free plan | Yes, 100 tasks a month, two-step Zaps only | No cloud free plan, 14-day trial with 1,000 executions. Self-hosting is free |
+| Paid cloud from | $19.99 a month, billed yearly ($29.99 billed monthly) | $20 a month, billed yearly ($24 billed monthly) |
 | Apps | 8,000 to 9,000+ | 400 to 1,200 native nodes, plus HTTP |
 | Self-hosting | No | Yes, Sustainable Use License |
 | AI agents | Zapier Agents, a separate product | AI Agent node, MCP, LangChain nodes |
@@ -117,7 +117,15 @@ Zapier's plans, per [Dupple's guide](https://dupple.com/learn/zapier-vs-n8n), wh
 - Professional: from $19.99 a month billed yearly. Monthly billing is about $29.99.
 - Team: from $69 a month billed yearly, up to 25 users.
 
-The $19.99 isn't the full picture. Zapier only shows the exact price after you pick a task tier. One comparison lists the base Professional plan at 750 tasks. Another guide cites a 5,000-task tier near $133. Check the [Zapier pricing page](https://zapier.com/pricing) with your own volume before you budget.
+The $19.99 isn't the full picture. Zapier only shows the exact price after you pick a task tier. On my plan screen, the Professional card showed $19.99 a month on yearly billing for 750 tasks, with $29.99 crossed out. The Team card showed $69 a month for 2,000 tasks, with $103.50 crossed out, and the Annual toggle said ‘Save 33%’. Zapier’s pricing page lists bigger tiers too. I read a text copy of it dated December 10, 2026, not in my own browser. It lists Professional at 2,000 tasks for $49 a month on yearly billing, 5,000 tasks for $89 ($133.50 billed monthly), and 10,000 tasks for $129. The $133.50 matches the 5,000-task figure near $133 that I saw in one guide. Check the [Zapier pricing page](https://zapier.com/pricing) with your own volume before you budget.
+
+![Zapier plan selection screen on December 11, 2026: Free $0 with 100 tasks a month, Professional $19.99 a month billed annually with 750 tasks](../../assets/compare/zapier-vs-n8n-zapier-plans.webp)
+
+*Zapier’s plan selection screen in my account, December 11, 2026. Prices are in USD and billed annually.*
+
+![Zapier Team plan $69 a month billed annually with 2,000 tasks and 25 users, and the Enterprise card with Contact Sales](../../assets/compare/zapier-vs-n8n-zapier-team.webp)
+
+*The same screen scrolled down, showing Team and Enterprise.*
 
 n8n's cloud plans, same source:
 
@@ -125,7 +133,13 @@ n8n's cloud plans, same source:
 - Pro: $50 a month billed yearly, 10,000 executions.
 - Business: self-hosted only. The figures conflict between pages, so I won't quote one.
 
-Euro prices add confusion. Hackceleration lists Starter at 24 EUR monthly and 20 EUR yearly. Another guide shows older Starter and Pro numbers with different execution counts. n8n changes plans often, so the [n8n pricing page](https://n8n.io/pricing/) should win over anything here.
+On my screen, n8n showed US dollars. Starter was US$24 and Pro was US$60 when billed monthly, and the Annual toggle said ‘Save 17%’. By my arithmetic, 17% off $24 is about $20 and 17% off $60 is about $50, which matches the yearly figures above. Starter showed 2.5k executions a month with unlimited steps, 1 shared project, 5 concurrent executions, 1,600 Assistant credits a month and 1 day of workflow history. Pro showed 10k executions as the default, with a 50k option, 3 shared projects, 20 concurrent executions, 4,000 Assistant credits a month and 5 days of workflow history.
+
+![n8n Cloud plan screen on December 11, 2026: Starter US$24 a month with 2.5k executions, Pro US$60 a month with 10k executions, Enterprise custom](../../assets/compare/zapier-vs-n8n-n8n-plans.webp)
+
+*n8n’s Choose a plan screen in my account, December 11, 2026, set to monthly billing.*
+
+Euro prices add confusion. The n8n pricing page text I read on December 10, 2026 listed Starter at 20 euros, Pro at 50 euros and Business at 667 euros on yearly billing, while Dupple lists Business at $800. That is one more sign that the Business figures conflict. Hackceleration lists Starter at 24 EUR monthly and 20 EUR yearly. Another guide shows older Starter and Pro numbers with different execution counts. n8n changes plans often, so the [n8n pricing page](https://n8n.io/pricing/) should win over anything here.
 
 ![Zapier vs n8n pricing: tasks versus executions on a 5-step workflow](../../assets/compare/zapier-vs-n8n-pricing.webp)
 
@@ -139,9 +153,21 @@ Overage works differently too. Past your Zapier limit, pay-per-task billing can 
 
 ### The free options
 
-Zapier's free plan is real, but it's small, and the details depend on which guide you trust. Dupple says it allows two-step Zaps. Hackceleration says single-step only. I can't settle that, so test it before you rely on it.
+Zapier's free plan is real, but it's small. Guides disagreed on whether it allows two-step Zaps (Dupple) or single-step only (Hackceleration). Zapier's own pricing page says two-step Zaps only, which means one trigger and one action. My plan screen also lists ‘Two-step Zaps’ under Free, along with Next Gen Zaps (Beta), Zapier MCP and the Zapier SDK (Beta). The same pricing page says the free plan does not include multi-step Zaps, premium apps or webhooks, and that it checks for new data every 15 minutes, so it is not instant.
 
-n8n has no permanent free cloud plan. You get a 14-day trial. The free route is the self-hosted Community Edition, which has no execution limit. You still pay for the server and your own time. One source puts a small server at about 5 to 15 euros a month, before updates and backups.
+Zapier also gives new accounts a Professional trial. Its pricing page says 14 days with no card. My home screen said ‘Zapier Pro trial ends Jan 10’ and showed plan tasks at 0 of 1,000. I do not know why that is longer than 14 days, so check what you get when you sign up.
+
+![Zapier home screen showing plan tasks 0 of 1,000 and the message Zapier Pro trial ends Jan 10](../../assets/compare/zapier-vs-n8n-zapier-trial.webp)
+
+*My Zapier home screen on December 11, 2026.*
+
+n8n has no permanent free cloud plan. I signed up on December 11, 2026, and my dashboard said ‘14 days left in your n8n trial’ with 0 of 1,000 executions used. It also showed 800 Assistant credits and a $2.00 free Gateway credit. The n8n pricing page text lists the same 1,000 executions, 800 Assistant credits and no credit card for the trial. Dupple says the instance is deleted if you do not upgrade, so do not store anything you need.
+
+![n8n dashboard showing 14 days left in the trial, 0 of 1,000 executions, 800 Assistant credits and $2.00 Gateway credits](../../assets/compare/zapier-vs-n8n-n8n-trial.webp)
+
+*My n8n Cloud dashboard on December 11, 2026. I blurred my instance name.*
+
+The free route is the self-hosted Community Edition, which has no execution limit. You still pay for the server and your own time. One source puts a small server at about 5 to 15 euros a month, before updates and backups. I did not self-host n8n myself.
 
 ## Ease of Use and Learning Curve
 
@@ -253,7 +279,7 @@ You live in Microsoft 365, so try Power Automate first. Or you only want smart-h
 
 For most readers of this site, I'd start with Zapier and move to n8n when the bills or limits start to hurt. That's the path I'd take. If you already have a developer, start with n8n and skip the move.
 
-I checked prices and plans here in November 2026 against third-party guides, and several of them disagree. Confirm the live numbers on the vendor pages first. You'll find more comparisons and reviews on the [AI Tool Vise homepage](/).
+I first checked prices and plans here in November 2026 against third-party guides, and several of them disagree. On December 11, 2026 I checked the Zapier and n8n plan pages myself and updated the numbers above. I did not build workflows in either tool. Confirm the live numbers on the vendor pages first. Last updated: December 11, 2026. You'll find more comparisons and reviews on the [AI Tool Vise homepage](/).
 
 ## Affiliate Disclosure
 
