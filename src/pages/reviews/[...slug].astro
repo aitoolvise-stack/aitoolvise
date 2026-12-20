@@ -19,6 +19,12 @@ const scorePct = rating ? (rating / 5) * 100 : 0;
 
 const formattedDate = pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
 
+const authorSchema = {
+  '@type': 'Person',
+  name: 'Muhammad Saad',
+  url: 'https://aitoolvise.com/about/',
+};
+
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
@@ -26,7 +32,7 @@ const articleSchema = {
   description,
   datePublished: pubDate.toISOString(),
   dateModified: (updatedDate ?? pubDate).toISOString(),
-  author: { '@type': 'Organization', name: 'AIToolvise' },
+  author: authorSchema,
   publisher: { '@type': 'Organization', name: 'AIToolvise' },
 };
 
@@ -35,7 +41,7 @@ const reviewSchema = rating && toolName ? {
   '@type': 'Review',
   itemReviewed: { '@type': 'SoftwareApplication', name: toolName },
   reviewRating: { '@type': 'Rating', ratingValue: rating, bestRating: 5, worstRating: 1 },
-  author: { '@type': 'Organization', name: 'AIToolvise' },
+  author: authorSchema,
   datePublished: pubDate.toISOString(),
 } : null;
 
@@ -60,7 +66,7 @@ const faqSchema = faq && faq.length > 0 ? {
       <p class="review__eyebrow">Review</p>
       <h1>{title}</h1>
       <p class="review__meta">
-        Published {formattedDate}
+        By <a href="/about/">Muhammad Saad</a> · Published {formattedDate}
         {updatedDate && ` · Updated ${updatedDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}`}
       </p>
     </header>
@@ -126,6 +132,7 @@ const faqSchema = faq && faq.length > 0 ? {
   .review__hero { padding-block: var(--space-4) var(--space-3); text-align: left; }
   .review__eyebrow { color: var(--color-blue); font-weight: 700; font-size: var(--fs-sm); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: var(--space-1); }
   .review__meta { color: var(--color-text-muted); font-size: var(--fs-sm); margin: 0; }
+  .review__meta a { color: var(--color-navy); font-weight: 600; }
 
   .verdict { display: flex; align-items: center; gap: var(--space-3); flex-wrap: wrap; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius); padding: var(--space-3); margin-block: var(--space-3); }
   .score-ring { --size: 96px; width: var(--size); height: var(--size); flex-shrink: 0; border-radius: 50%; background: conic-gradient(var(--color-green) calc(var(--pct) * 1%), var(--color-border) 0); display: flex; align-items: center; justify-content: center; position: relative; }

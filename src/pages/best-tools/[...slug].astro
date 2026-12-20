@@ -17,6 +17,12 @@ const toc = headings.filter((h) => h.depth === 2);
 
 const formattedDate = pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
 
+const authorSchema = {
+  '@type': 'Person',
+  name: 'Muhammad Saad',
+  url: 'https://aitoolvise.com/about/',
+};
+
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
@@ -24,7 +30,7 @@ const articleSchema = {
   description,
   datePublished: pubDate.toISOString(),
   dateModified: (updatedDate ?? pubDate).toISOString(),
-  author: { '@type': 'Organization', name: 'AIToolvise' },
+  author: authorSchema,
   publisher: { '@type': 'Organization', name: 'AIToolvise' },
 };
 
@@ -48,7 +54,7 @@ const faqSchema = faq && faq.length > 0 ? {
       <p class="post__eyebrow">Best Tools</p>
       <h1>{title}</h1>
       <p class="post__meta">
-        Published {formattedDate}
+        By <a href="/about/">Muhammad Saad</a> · Published {formattedDate}
         {updatedDate && ` · Updated ${updatedDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}`}
       </p>
     </header>
@@ -89,6 +95,7 @@ const faqSchema = faq && faq.length > 0 ? {
   .post__hero { padding-block: var(--space-4) var(--space-3); }
   .post__eyebrow { color: var(--color-blue); font-weight: 700; font-size: var(--fs-sm); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: var(--space-1); }
   .post__meta { color: var(--color-text-muted); font-size: var(--fs-sm); margin: 0; }
+  .post__meta a { color: var(--color-navy); font-weight: 600; }
 
   /* Two-column layout: TOC + body */
   .post__layout {
