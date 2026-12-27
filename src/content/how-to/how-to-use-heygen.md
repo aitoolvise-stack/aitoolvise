@@ -1,7 +1,8 @@
 ---
 title: "How to Use HeyGen: A Complete Guide for 2026"
-description: "Learn how to use HeyGen step by step: Video Agent, building videos manually, translating existing footage, and real tips to get better results faster."
+description: "How to use HeyGen step by step: create an AI avatar, pick a voice, make a video on the free plan, and see what the watermark and download limit mean."
 pubDate: 2026-08-16
+updatedDate: 2026-12-27
 image:
   src: "../../assets/how-to/how-to-use-heygen.webp"
   alt: "How to use HeyGen 2026 step-by-step guide"
@@ -11,102 +12,203 @@ toolUrl: "https://www.heygen.com"
 tags: ["ai-video", "tutorial", "avatar-tools"]
 faq:
   - question: "Is HeyGen free to use?"
-    answer: "Yes, HeyGen has a free plan with no credit card required, though it's limited to a small number of short videos with a watermark. For the full breakdown of every paid tier, see our HeyGen pricing review."
-  - question: "How do I make a custom avatar in HeyGen?"
-    answer: "Upload a short video of yourself following HeyGen's on-screen guidance, and the platform builds a digital twin you can reuse across future videos. Custom avatars require an on-camera identity verification step and are available starting on paid plans."
+    answer: "Yes, there is a free plan. On my free account I could make 1 video, it carried a HeyGen watermark, and the download button asked me to upgrade. HeyGen's pricing page lists up to 3 watermarked videos a month, so the number may depend on your account. For every paid tier, see my HeyGen pricing review."
+  - question: "How do I make a video in HeyGen step by step?"
+    answer: "Create or pick an avatar, choose a voice, then click Create video and choose Guided Creation or Prompt to Video. Add your script, check the voice preview, and click Generate video. When it finishes, you can share the video or, on a paid plan, download it."
+  - question: "How do I make an avatar in HeyGen?"
+    answer: "You can upload a photo, upload footage for a custom video avatar, or generate an avatar with AI. For the AI route, fill in the name, age, gender and a description, then pick one of four generated photos and choose a voice. HeyGen's pricing page lists one custom video avatar on the Free plan. Custom video avatars also involve an on-camera verification step, so check the current rules in your account."
+  - question: "Can I download my HeyGen video on the free plan?"
+    answer: "Not in my test. The free video had a HeyGen watermark across the frame, and clicking Download opened an upgrade pop-up for Creator and Pro. I could view the video and see sharing options. Watermark removal is listed from the Creator plan up."
   - question: "How do I translate a video with HeyGen?"
-    answer: "Upload an existing video or select one you've already created, choose a target language, and turn on lip-sync if you want the mouth movement to match the translated audio. HeyGen supports translation across 175+ languages and dialects."
+    answer: "Upload an existing video or select one you've already created, choose a target language, and turn on lip-sync if you want the mouth movement to match the translated audio. HeyGen's pricing page lists 175+ languages and dialects on paid plans. I haven't tested translation myself."
   - question: "What is HeyGen's Video Agent?"
-    answer: "Video Agent is HeyGen's prompt-to-video feature. Describe what you want in plain language, and it writes the script, picks an avatar and voice, and renders a finished video without you building each piece manually."
+    answer: "Video Agent is HeyGen's prompt-to-video feature. You describe your idea or paste a script, with an avatar and voice selected, and HeyGen builds the video. On my free account the page said videos were limited to 60 seconds."
   - question: "Can I automate HeyGen videos with a spreadsheet or API?"
-    answer: "Yes. HeyGen's API accepts a script and returns a rendered video, so it's possible to loop through a spreadsheet of names or details and generate a personalized video for each row, commonly done through automation tools or custom scripts."
+    answer: "Yes. HeyGen has an API that takes a script and returns a rendered video, so you can loop through a spreadsheet of names or details and make one video per row. Teams do this with automation tools or custom scripts. I haven't built this workflow myself."
   - question: "What is HyperFrames?"
     answer: "HyperFrames is a separate, more technical HeyGen product for generating motion-graphics video through a coding agent, CLI, or Studio interface. It's free, open-source, and doesn't draw from your HeyGen credit balance, but it's built for developers rather than a general audience."
   - question: "Is HeyGen good for game trailers or pitches?"
-    answer: "It can be useful for prototyping pitch videos, character dialogue mockups, and localized marketing or training content, though it isn't a replacement for cinematic in-engine rendering. Several game developers use it as a fast way to test an idea before investing in full production."
+    answer: "It can help with rough pitch videos, character dialogue mockups, and localized marketing or training content. It isn't a replacement for cinematic in-engine rendering. Treat it as a fast way to test an idea before you spend on full production."
   - question: "How long does it take to render a HeyGen video?"
-    answer: "Render time depends on video length and which avatar model you're using, but most short videos finish in a few minutes. Higher-fidelity avatar models and longer runtimes take proportionally longer."
+    answer: "In my free-account test, a short video took roughly 2 to 4 minutes by my estimate, and the AI avatar took 30 to 60 seconds. Render time depends on video length, the avatar model, and your plan. HeyGen's comparison table lists Standard processing speed on Free and faster speeds on paid plans."
 draft: false
 ---
 
-HeyGen can feel like two different products depending on how you approach it: type a prompt and get a finished video in minutes, or build one piece by piece with full control over the avatar, script, and voice. Neither way is wrong — they just suit different situations. This guide walks through both paths, plus translating existing footage, one real way to automate personalized videos at scale, and a newer, more technical HeyGen product most people haven't heard of yet. If you're still comparing plans, our [HeyGen pricing review](/reviews/heygen-pricing-review/) covers every tier and the credit system in detail — this guide picks up from there and stays focused on actually making videos.
+HeyGen turns a script into a video with an AI presenter. In this guide I walk through what I actually did on a free account on December 27, 2026: making an AI avatar, picking a voice, writing a script, and generating a video. I also show what the free plan lets you do with the finished video, because that surprised me. Then I cover translation, personalized videos at scale, and HyperFrames. If you're still comparing plans, my [HeyGen pricing review](/reviews/heygen-pricing-review/) has the prices and credit costs.
 
 ![How to use HeyGen: two paths from idea to finished video](../../assets/how-to/how-to-use-heygen.webp)
 
 ## Before You Start
 
-If this is your first time in HeyGen, here's the short version: it turns a script, prompt, or existing recording into a presenter-led video using AI avatars, generated voices, and translation — no camera, actor, or studio required. That's really all the context this guide needs to give you, since the goal here is showing you how to actually use it, not re-explaining what it is from scratch.
+HeyGen makes presenter-led videos from a script, a prompt or an existing recording. You don't need a camera or a studio. This guide shows the steps and the screens.
 
-## How to Create Your First HeyGen Account
+Short version of what I found on the free plan:
 
-Signing up takes a couple of minutes and doesn't require a credit card. Head to HeyGen's site, create an account with an email or a Google/Microsoft login, and you'll land on the free plan by default. That gives you a small number of short videos with a watermark — enough to get a real feel for the interface, the avatar library, and how a script turns into a finished video before deciding whether to upgrade.
+- I could make 1 video, about 14 seconds long.
+- The HeyGen watermark covered the whole frame.
+- I couldn't download it. The download button asked me to upgrade.
+- I could share it from HeyGen, and the page listed edits like Upscale Video and Change Thumbnail.
 
-Once you're in, take a minute to look around before jumping into your first video. The main dashboard shows recent projects, a library of stock avatars and voices, and a prompt box for Video Agent right up top. Getting oriented here first saves you from hunting for features mid-project later. If you want the exact numbers on what each paid tier unlocks beyond the free plan, that's covered fully in our pricing review rather than repeated here.
+HeyGen's own pricing page says 3 watermarked videos a month for Free, so your allowance may differ from mine.
 
-## The Fastest Way: Using Video Agent
+## How to Create Your HeyGen Account
 
-If you just want a video and don't need to fine-tune every detail, Video Agent is the quickest route from idea to finished output. Type a description of what you want — something like "a presenter explaining our product launch in 30 seconds" — and it handles the rest: writing the script, selecting a fitting avatar and voice, and rendering the video without you touching a timeline.
+Sign up on HeyGen's site and you land on the free plan. My first screen after sign-in was the HeyGen home page. It showed a step tracker (create an avatar, improve it, create a video), a My videos area, and Apps such as Prompt to video, PPT/PDF to video and Translate a video.
 
-The quality of what you get back tracks closely with how specific your prompt is. A vague request produces a generic result; naming your product, your tone, roughly how long you want the video to run, and who it's for gets you much closer to something usable on the first try. Compare "make a marketing video" against "a 30-second energetic video introducing our new budgeting app to young professionals, ending with a call to download" — the second version gives Video Agent enough to work with that you'll likely need only minor edits rather than a full rewrite.
+Take a minute to look around before your first video. The free plan limits show up in small print, such as "Free plan: videos up to 60 seconds" on the Video Agent page.
 
-Video Agent is well-suited to quick internal videos, social content, or a first draft you'll refine later, since it removes the blank-page problem entirely. For anything requiring exact brand language, a specific avatar you've already built, or precise timing down to the second, the manual approach below gives you more control over every piece.
+## Step 1: Create Your Avatar
 
-## The Manual Way: Building a Video Step by Step
+When I clicked create, HeyGen asked me to make my own avatar or pick one. You can upload a photo of yourself, upload a photo for a new character, or create one with AI. I used AI.
 
-When you need more control than a prompt allows, HeyGen's standard editor breaks the process into a few clear steps.
+![HeyGen AI avatar form with name, age, gender and description fields](../../assets/how-to/heygen-create-avatar-ai-form.webp)
 
-**Choose an avatar.** You can pick from HeyGen's library of stock avatars, spanning different appearances, outfits, and settings, or build a custom digital twin from a short video of yourself. Custom avatars require an on-camera identity verification step and are available starting on paid plans — full pricing on that is in our review, linked above. If you're producing regular content under a consistent brand identity, a custom avatar is usually worth the setup time; for one-off or varied content, the stock library alone covers most needs.
+The form asks for:
 
-**Write or generate a script.** Type your own script directly, or let HeyGen draft one from a short prompt that you can then edit line by line. Either way, you'll see the full text before anything renders, so it's easy to catch anything that reads awkwardly out loud. This is also the point to decide on pacing — HeyGen estimates runtime as you type, so you can trim or expand before committing to a render.
+- **Name, age and gender** (required)
+- **A description of the avatar** (required), plus an optional ethnicity
+- **Orientation:** Landscape, Portrait or Square
+- **Pose:** Full Body, Upper Body or Face
+- **Style**, which I left unspecified
 
-**Pick a voice.** Choose from HeyGen's stock voice library, filterable by language, tone, and gender, or use a cloned voice if you've set one up. Voice and avatar don't have to match a stereotype — you can pair any voice with any avatar, which is useful if you've found a voice that fits your brand but not the exact avatar you'd normally pick.
+Click generate, and HeyGen shows a "Generating your avatar" screen. It says the process may take 30 to 60 seconds and asks you not to leave the page. Mine finished in about a minute.
 
-**Preview, then render.** HeyGen shows a preview before committing to a final render, which is worth actually watching in full rather than skipping — catching a script or pacing issue here saves you a wasted render and, depending on your plan, real credits.
+![HeyGen generating the avatar, with a 30 to 60 second notice](../../assets/how-to/heygen-avatar-generating.webp)
+
+HeyGen gives you four photos. Tick the one you like and click Save. If none look right, you can use Generate again or Edit prompt.
+
+![Four AI avatar photos to choose from in HeyGen](../../assets/how-to/heygen-avatar-four-options.webp)
+
+## Step 2: Pick a Voice
+
+Next comes the voice. HeyGen showed six voices, each with a play button, plus a "Use another voice" option. Play a few before you choose, then click Use this voice.
+
+![HeyGen voice picker with six voices and a play button on each](../../assets/how-to/heygen-choose-voice.webp)
+
+After this, the home screen showed the avatar as created and ready for step 3, Create Video. There's also an Add Looks button if you want more outfits or settings for the same avatar.
+
+![HeyGen home screen after the avatar is created](../../assets/how-to/heygen-home-avatar-created.webp)
+
+## Step 3: Choose Guided Creation or Prompt to Video
+
+When I clicked Create video, HeyGen offered two paths:
+
+- **Guided Creation**, marked "Recommended". HeyGen describes it as the default for everyone, with step-by-step guidance for higher quality and more control.
+- **Prompt to Video**, described as for advanced users, with more freedom and less control.
+
+If you're a beginner, I'd start with Guided Creation. I clicked Describe your video, the Prompt to Video path, to test it.
+
+![HeyGen's Make your first video screen: Guided Creation or Prompt to Video](../../assets/how-to/heygen-guided-vs-prompt.webp)
+
+## Step 4: Write Your Script
+
+The creation screen already had my avatar and voice selected. On the left there's an Add inspiration panel with options like Recreate, Intros, Captions, Format and Brand. At the bottom there are Script Writer and Auto-pilot buttons. I didn't use them. I typed my own script.
+
+![HeyGen Video Agent screen with a script typed in](../../assets/how-to/heygen-video-agent-script.webp)
+
+Script length matters on the free plan. My first script was about 410 characters, and HeyGen said it was over the free limit. A script of 200 characters went through, and the counter showed 200 / 210.
+
+Click Generate video and HeyGen opens a "Polish your delivery" screen. It lets you check three things before you generate:
+
+- **Gestures and Tone**, which had a paid diamond on my account
+- **Voice**, with a play button so you can hear it. My 200-character script ran about 11 seconds.
+- **Avatar model**, which showed "Avatar 6 · Pro" on mine
+
+![HeyGen Polish your delivery screen with a 200 of 210 character counter](../../assets/how-to/heygen-polish-delivery.webp)
+
+Listen to the voice preview before you generate. On the free plan, I only got one video.
+
+## Step 5: Generate the Video and Wait
+
+Click Generate video again. I ran into upgrade screens a few times on the way, mostly because of the script length and the Pro avatar model. At one point HeyGen offered 4K and also an option to continue with 720p, and I took the 720p option. I didn't capture that screen, so treat it as my recollection.
+
+After that, the video generated. By my estimate it took about 2 to 4 minutes. I didn't time it with a stopwatch.
+
+## Step 6: What You Can Do With the Finished Video
+
+The finished video page showed my video with the HeyGen watermark tiled across the whole frame. Under the video, HeyGen wrote a short summary of its own.
+
+![HeyGen finished video page with watermark and Make Edits options](../../assets/how-to/heygen-finished-video-page.webp)
+
+On the right there's a Make Edits panel. It listed:
+
+- **Remove Watermark**, marked "Available with Creator Plan"
+- New revision in AI Studio
+- Translate (marked Beta)
+- Upscale Video
+- AI Clipping (marked New)
+- Change Thumbnail
+
+I didn't try the edits other than the watermark option. The Share button opened a window with YouTube, Instagram, LinkedIn, Facebook and TikTok, plus Copy link, Embed, Email thumbnail and Code. I didn't test whether a shared link plays for other people.
+
+![HeyGen share window with YouTube, Instagram, LinkedIn, Facebook and TikTok](../../assets/how-to/heygen-share-options.webp)
+
+When I clicked the download icon, HeyGen opened an upgrade pop-up for Creator and Pro instead of a file.
+
+![HeyGen download pop-up asking free users to upgrade](../../assets/how-to/heygen-free-download-upgrade-popup.webp)
+
+So on my free account, I could make one watermarked video and watch or share it, but not download it. To get the file without the watermark, you need a paid plan. HeyGen's table lists watermark removal from Creator up. My [pricing review](/reviews/heygen-pricing-review/) has the numbers.
+
+## Video Agent: Describe an Idea or Paste a Script
+
+Video Agent is the Prompt to Video route. The page says "What should your video be about?" and asks you to describe your idea or paste a script. A hint on the page says you'll see the plan before anything is made.
+
+A specific prompt gets a better result than a vague one. Compare "make a marketing video" with "a 30-second energetic video introducing our new budgeting app to young professionals, ending with a call to download". The second gives Video Agent more to work with.
+
+On paid plans, HeyGen's credit article lists Video Agent at 40 credits a minute for standard, and 120 for the Seedance option. See the pricing review for what that means for your plan.
+
+## Building a Video Step by Step in the Standard Editor
+
+If you want more control, use the guided path or the standard editor. The same pieces apply:
+
+**Choose an avatar.** Pick from HeyGen's stock avatars or make your own. HeyGen's pricing page lists 500+ stock avatars on Free and 700+ on paid plans. It also lists one custom video avatar on Free, and 1+ on Creator and Pro. A custom video avatar is built from your own footage and involves an on-camera verification step. If you plan to use one often, it's worth the setup time.
+
+**Write or generate a script.** Type your own, or let HeyGen draft one. You see the text before anything renders. Read it aloud. The editor shows a character count, and on the free plan the limit was 210 characters on my account.
+
+**Pick a voice.** Choose from the voice library, or use a cloned voice if your plan includes one. You can pair any voice with any avatar.
+
+**Play the preview before you generate.** The voice preview tells you if the pacing is off. On a paid plan, fixing a script mistake after rendering may cost you more credits, so check first. I didn't test how HeyGen bills a re-render.
 
 ## How to Translate a Video with HeyGen
 
-![Translating a video with HeyGen: 4 steps from upload to export](../../assets/how-to/heygen-translation-steps.webp)
+Translation is one of HeyGen's main features. Upload an existing video, or select one you made in HeyGen, choose the target language, and decide whether to turn on lip-sync. Lip-sync adjusts the mouth movement to match the new audio.
 
-Translation is one of HeyGen's strongest, most distinct features, and it deserves its own walkthrough rather than a footnote. Upload an existing video, or select one you've already made inside HeyGen, choose your target language from a list covering 175+ languages and dialects, and decide whether to turn on lip-sync — which adjusts mouth movement to match the new audio rather than leaving the original lip movement mismatched with translated speech.
+HeyGen's pricing page lists 175+ languages and dialects on paid plans. Its credit article lists translation at 6 credits a minute (Speed), 10 (Precision), or 4 with no lip-sync. I haven't tested translation, so I can't tell you how well it handles idioms.
 
-Machine translation of a script generally handles straightforward, literal content well — instructions, product descriptions, and factual explanations tend to come through cleanly. Where it can wobble is idiom, humor, and anything culturally specific — a joke or turn of phrase that lands in English doesn't always translate cleanly, so it's worth having a native speaker review anything customer-facing before it goes out, especially for markets where tone matters as much as accuracy. A useful habit: write your original script in plain, direct language from the start if you know it's headed for translation, since simpler source material tends to translate more reliably than anything relying on wordplay or cultural references.
+A habit that helps: write the original script in plain, direct language if you know it's going to be translated. Have a native speaker check anything customer-facing.
 
 ## Using HeyGen for Personalized Videos at Scale
 
-![Personalized HeyGen videos at scale: spreadsheet to API to output](../../assets/how-to/heygen-personalized-videos-workflow.webp)
+HeyGen's API accepts a script and returns a rendered video. That means you can loop through a list of names, companies or details and generate a personalized video for each one automatically.
 
-One workflow worth knowing about, even if you never build it yourself: HeyGen's API accepts a script and returns a rendered video, which means it's possible to loop through a list of names, companies, or details and generate a personalized video for each one automatically, rather than manually building dozens of near-identical videos by hand.
+The usual shape is a spreadsheet with a row per person, a script template with those fields swapped in, an API call that renders each version, and a final step that sends or downloads the result. You don't have to be a developer. A no-code automation tool that connects to HeyGen's API can do it. I haven't built this myself.
 
-The shape of it usually looks like this — a spreadsheet with a row per person (name, company, whatever detail you want to personalize), a script template with those fields swapped in per row, an API call that renders each version, and a final step that sends or downloads the result. Real estate agents have used this exact pattern to send a personalized property walkthrough to each lead by name, and sales teams use it for outreach that feels individually made rather than templated, since a video addressed to someone by name and company tends to get noticed far more than a generic template.
+Plan for credits. Each rendered video in a batch uses credits like any other video, so a campaign of a few hundred videos needs a plan with enough credits.
 
-You don't need to be a developer to use HeyGen day to day, but if this kind of automation is something your team wants, it's a genuinely achievable project with a bit of API and spreadsheet work, or through a no-code automation tool that connects to HeyGen's API directly without writing custom code at all. The main tradeoff to plan around is credits — each rendered video in a batch draws from the same pool as videos you create manually, so a campaign of a few hundred personalized videos needs a plan tier with enough headroom to cover it.
+## HyperFrames: HeyGen's More Technical Tool
 
-## HyperFrames: HeyGen's Newer, More Technical Tool
+HyperFrames is separate from the main HeyGen app. It's free and open-source. It generates motion-graphics video, such as animated product intros, through a coding agent, a CLI or a Studio interface. Rendering locally with HyperFrames doesn't use your HeyGen credits.
 
-Separate from the main HeyGen app, HyperFrames is a newer product worth knowing exists, even though it's not for everyone. It's free, open-source, and generates motion-graphics video — think animated product intros or explainer-style graphics rather than avatar-led presentation videos — through a coding agent, a CLI, or a Studio interface. Rendering locally with HyperFrames doesn't draw from your HeyGen credit balance at all.
-
-The honest framing here: this is built for developers comfortable working from a terminal or directing a coding agent, not a general HeyGen user just looking to make a presenter video. If that's not you, there's no need to touch it — the main HeyGen app covers everything most people need. Where HyperFrames does make sense for a non-developer is if you're already working alongside a technical teammate who wants to generate branded intro or outro graphics programmatically, since it can plug into an existing content pipeline without anyone touching HeyGen's main video editor at all.
+It's built for people comfortable in a terminal or directing a coding agent. If that isn't you, skip it. The main app covers what most people need.
 
 ## HeyGen for Game Studios and Creators
 
-Outside marketing and training, HeyGen has picked up real use among game developers and studios, mostly for work that isn't the final cinematic product. Quick pitch videos, mocked-up character dialogue to test a concept before full production, localized marketing material, and internal training content are all places where an avatar-led video saves real time compared to a full production pipeline. It isn't a substitute for in-engine cinematic rendering, but as a fast way to validate an idea or produce supporting content, it holds up well.
-
-For a small studio pitching a publisher, a rough avatar-led walkthrough of a game concept can communicate tone and pacing well before anyone commits to a real trailer, and translated versions of the same pitch make it easier to test interest with international publishers without re-recording anything from scratch.
+Outside marketing and training, a script-to-video tool can help with quick pitch videos, mocked-up character dialogue, localized marketing material and internal training. It isn't a substitute for in-engine cinematic rendering. It's a fast way to test an idea before you spend on a real trailer.
 
 ## Practical Tips for Better HeyGen Videos
 
-A handful of habits make a real difference in output quality:
+**Write for the ear, not the eye.** Read your script aloud before you generate. Short sentences and natural pauses sound more human once an avatar says them.
 
-**Write for the ear, not the eye.** Read your script out loud before rendering. Sentences that look fine on a page often sound stiff or run-on when spoken — short sentences and natural pauses read as far more human once an avatar is actually saying them.
+**Keep free-plan scripts short.** On my account the limit was 210 characters. Long scripts were refused.
 
-**Always preview before rendering.** It costs nothing extra and catches pacing or script issues before you spend a full render on something you'll just redo.
+**Play the voice preview first.** It was the one check I could do for free before I used my video.
 
-**Give custom avatars clean source footage.** Good lighting, a steady camera, and a clear, unobstructed view of your face during the training video all translate directly into a more convincing final avatar — rushed or poorly lit source footage is the most common reason a custom avatar looks noticeably artificial.
+**Give custom avatars clean source footage.** Good lighting, a steady camera and a clear view of your face help the final avatar.
 
-**Match voice pacing to the avatar's energy.** A fast, clipped voice paired with a calm, still avatar can feel oddly mismatched on screen. If your script has a lot of energy, either pick a voice with matching pace or expect to trim a few lines so the avatar doesn't look like it's rushing to keep up with the audio.
+**Match voice pacing to the avatar's energy.** A fast voice on a calm avatar can look mismatched. Pick a voice with a matching pace or trim lines so the avatar doesn't look rushed.
 
-*This guide reflects HeyGen's features and interface as of August 2026. Features, pricing, and available tools change over time — check [HeyGen's official site](https://www.heygen.com) if something here doesn't match what you're seeing. Browse more of our AI tool guides from the [homepage](/).*
+*This guide reflects my test of a HeyGen free account on December 27, 2026. I didn't test paid plans, translation, the API or HyperFrames. HeyGen changes features and limits often. If something here doesn't match your screen, check [HeyGen's official site](https://www.heygen.com). Browse more of our AI tool guides from the [homepage](/).*
 
 ## Affiliate Disclosure
 
-This article may contain affiliate links. If you sign up for HeyGen or another product through a link on this page, we may earn a commission at no extra cost to you. This helps support the research and testing that goes into guides like this one. Our opinions and recommendations are based on independent research and, where possible, hands-on use of the platform — affiliate relationships don't influence which products we cover or how we rate them.
+This article may contain affiliate links. If you sign up for HeyGen or another product through a link on this page, we may earn a commission at no extra cost to you. This helps support the research and testing that goes into guides like this one. Our opinions and recommendations are based on independent research and, where possible, hands-on use of the platform. Affiliate relationships don't influence which products we cover or how we rate them.
