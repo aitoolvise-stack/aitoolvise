@@ -2,6 +2,7 @@
 title: "GitHub Copilot Pricing Review 2026: Is It Worth It?"
 description: "GitHub Copilot pricing review for 2026: every plan from Free to Max, how AI credits work, Business and Enterprise costs, and whether it's worth paying for."
 pubDate: 2026-10-16
+updatedDate: 2026-12-30
 image:
   src: "../../assets/reviews/github-copilot-pricing.webp"
   alt: "GitHub Copilot pricing review 2026 showing Free, Pro, Pro+ and Max plans"
@@ -15,35 +16,21 @@ faq:
   - question: "Is a GitHub Copilot subscription worth it?"
     answer: "I think so, if autocomplete and the odd question in chat is what you want. Ten bucks is hard to argue with. If you're planning to run agents for hours every single day, I'd pause, because that's exactly where credits disappear."
   - question: "Is it worth paying extra for Copilot?"
-    answer: "Not until you've actually hit the wall on the plan you're on. I worked it out from GitHub's own allowances. Pro+ starts beating Pro plus overage at roughly $44 of monthly usage, and Max beats Pro+ plus overage somewhere past $131. Below that, you're buying room you won't use."
+    answer: "Not until you've actually hit the wall on the plan you're on. I worked it out from GitHub's own allowances. By my arithmetic, Pro+ starts beating Pro plus overage at roughly $44 of monthly usage, and Max beats Pro+ plus overage somewhere past $131. Below that, you're buying room you won't use."
   - question: "What are the downsides of using GitHub Copilot?"
     answer: "Unused credits vanish on the 1st, no rollover. It's also tough to predict what a session will cost, since a long chat gets pricier the longer it runs. And one agent session can swallow most of a month's allowance, which surprises a lot of people."
-  - question: "What is the GitHub Copilot controversy?"
-    answer: "The loud one is the June 1, 2026 billing switch. Flat premium requests became token-based credits and plenty of developers weren't happy. There's an older one as well, a 2022 lawsuit about whether training on public open-source code respected the licenses."
-  - question: "Why don't people like Copilot?"
-    answer: "Mostly because of the bill. Since credits launched, Reddit and GitHub's forums are packed with people who burned through a month in a day or two. Some simply like Cursor or Claude Code better for big multi-file work. The inline suggestions still get praise, and those don't cost credits."
-  - question: "Why is Copilot so bad compared to ChatGPT?"
-    answer: "I wouldn't say bad. They're built for different jobs. Copilot lives in your editor and reads your code, while ChatGPT is a chat window. Copilot even offers OpenAI models, so quality is often close. It feels worse on long agent tasks, mainly because of what they cost. Also, Google keeps mixing it up with Microsoft's Copilot, which is a different thing entirely."
-  - question: "Is there a better app than Copilot?"
-    answer: "Sometimes. Want an editor built around AI? Try Cursor. Want an agent in your terminal? Claude Code. But for plain autocomplete at a low price, or if your team already runs on GitHub, Copilot is the easy pick."
   - question: "Why shouldn't I use Copilot?"
     answer: "Skip it if you want one flat price and no surprises, if you run long agent sessions all day, or if your employer doesn't allow code to go to outside AI services. Otherwise there's a free plan, so trying it costs you nothing."
-  - question: "Does anyone actually use Copilot?"
-    answer: "Loads of people. Back in July 2025 Microsoft said it had passed 20 million all-time users, with 90% of the Fortune 100 on board. Nobody publishes how many are active each month though, so I wouldn't lean too hard on that big number."
   - question: "What went wrong with Copilot?"
     answer: "The pricing, not the product. When GitHub swapped premium-request counts for credits on June 1, heavy agent users watched their allowance drain much faster than before. Since then GitHub has added spend meters, budgets and session limits. The credit model is still here, though."
-  - question: "Why is Copilot not famous?"
-    answer: "With developers it is. The problem is the name. Microsoft also calls its Windows and Microsoft 365 assistant Copilot, and that one hogs the general attention, so people looking for one often end up at the other."
   - question: "What is the difference between Copilot Individual and Business plans?"
-    answer: "Individual is one person paying their own way. Business is $19 a seat and adds admin policies, audit logs and a single company bill, plus 1,900 credits per seat each month. If your company hands you a Business seat, your personal plan gets cancelled and you're refunded for the unused part."
+    answer: "Individual is one person paying their own way. Business is $19 a seat and adds admin policies, access and budget controls and a single company bill, plus 1,900 credits per seat each month. If your company hands you a Business seat, your personal plan gets cancelled and you're refunded for the unused part."
   - question: "Is GitHub Copilot free for students?"
-    answer: "Yes. Verified students get it through GitHub Education, and verified teachers and maintainers of popular open-source projects can get Copilot Pro free too. GitHub rechecks every month. One warning: students reportedly get far fewer credits than someone paying for Pro."
+    answer: "Yes. Verified students get it through GitHub Education, and verified teachers and maintainers of popular open-source projects can get Copilot Pro free too. GitHub rechecks every month. One warning: GitHub's docs say the Student plan has an allowance of AI credits and auto model selection only, and I couldn't find the credit number."
   - question: "How much does GitHub Copilot Enterprise cost?"
-    answer: "$39 a seat a month, with 3,900 credits each. What people forget is you also need GitHub Enterprise Cloud, billed separately. So the real cost per developer ends up higher than $39."
+    answer: "$39 a seat a month, with 3,900 credits each. What people forget is you may also need GitHub Enterprise Cloud, billed separately, so confirm the full cost with GitHub sales. The real cost per developer can end up higher than $39."
   - question: "How much does Copilot code review cost?"
     answer: "Every review uses AI credits now, and on private repos it eats GitHub Actions minutes as well. Public repos don't pay the Actions part. There's no flat price per review, so run a few and check your billing page."
-  - question: "Is GitHub Copilot priced differently in the UK?"
-    answer: "I couldn't find a separate UK price list. GitHub quotes dollars and tax like VAT may get added at checkout, so go by the total on your own billing page."
 draft: false
 ---
 
@@ -64,6 +51,8 @@ The short answer on GitHub Copilot pricing is that it costs between $0 and $100 
 | Business | $19/seat/month | 1,900 per seat | Small and mid-size teams |
 | Enterprise | $39/seat/month | 3,900 per seat | Large organizations |
 
+![GitHub Copilot plans page showing Free, Pro, Pro+ and Max](../../assets/reviews/github-copilot-plans-individuals.webp)
+
 Code completions and next edit suggestions are unlimited on every paid plan, so the credit pool only matters when you use chat, agents or code review. That's the detail most people miss, and it's why a $10 plan can feel generous for one developer and tight for another.
 
 ## From Premium Requests to AI Credits: What Changed in June 2026
@@ -80,7 +69,9 @@ Completions and next edit suggestions don't use credits on paid plans. If you mo
 
 ### What Happens When Credits Run Out
 
-Credits don't roll over, and the pool resets at 00:00 UTC on the first of the month. Your own plan's credits are used in order, base first and flex second. When they're gone, individuals can upgrade and pay the price difference, set a USD budget for extra usage, or wait for the reset. Organizations pay $0.01 per extra credit.
+Credits don't roll over, and the pool resets at 00:00 UTC on the first of the month. Your own plan's credits are used in order, base first and flex second. GitHub's plans page says flex credits "may change over time", so treat the totals above as today's numbers.
+
+![GitHub Copilot compare table showing base credits, flex allotment and pooled usage](../../assets/reviews/github-copilot-ai-credits-compare.webp) When they're gone, individuals can upgrade and pay the price difference, set a USD budget for extra usage, or wait for the reset. Organizations pay $0.01 per extra credit.
 
 ## GitHub Copilot Free, Pro, Pro+ and Max
 
@@ -88,7 +79,7 @@ All four individual plans include the Copilot CLI and the Copilot app. What chan
 
 ### Copilot Free: What You Get for $0
 
-Free gives you 2,000 completions a month and limited chat, with the model chosen automatically for you. Agent features are restricted, and code review is limited to reviewing a selection in VS Code. It's enough to decide whether you like the workflow, and not enough for a full workday.
+Free gives you 2,000 completions a month and limited chat and agent usage, with the model chosen automatically for you. GitHub's compare table lists agent mode and the CLI on Free, but not pull request review or Copilot in the cloud, and it doesn't give a credit number for Free. It's enough to decide whether you like the workflow, and not enough for a full workday. I tried it myself, and you can see what I found in the free plan test below.
 
 ### Copilot Pro: The $10 Plan Most People Should Start With
 
@@ -96,15 +87,43 @@ Pro removes the completion cap and gives you 1,500 credits, split into 1,000 bas
 
 ### Copilot Pro+: Seven Thousand Credits for $39
 
-Pro+ includes 7,000 credits (3,900 base, 3,100 flex) and access to the premium models, including Opus-class options that were pulled back from the entry tier. It's the plan for developers who use agents daily and kept hitting the wall on Pro.
+Pro+ includes 7,000 credits (3,900 base, 3,100 flex) and access to the premium models, including Opus, which GitHub's model table marks as unavailable on Pro. It's the plan for developers who use agents daily and kept hitting the wall on Pro.
 
 ### Copilot Max: The $100 Tier for Power Users
 
-Max arrived this summer for people who need more capacity. It includes 20,000 credits (10,000 base, 10,000 flex) and priority access to premium models. Availability for new sign-ups has been rolling out in stages, so check your account before planning around it.
+Max is for people who need more capacity. It includes 20,000 credits (10,000 base, 10,000 flex) and priority access to new models, and GitHub's plans page lists it at "2.9x+ included usage than Pro+".
 
 ### How to Upgrade Your Copilot Plan
 
-Upgrade from your Copilot settings on GitHub. GitHub's docs say individuals who run out of credits can upgrade and pay the price difference. Cancellation takes effect at the end of your billing cycle, so you can downgrade without losing what you've already paid for.
+Upgrade from your Copilot settings on GitHub. GitHub's docs say individuals who run out of credits can upgrade and pay the price difference.
+
+## What I Saw on the Free Plan
+
+I used Copilot Free on a GitHub account, in a new empty folder in VS Code. I didn't open any of my real projects. I made a `test.py` file and tried inline suggestions and agent chat. It was one short session on December 30, 2026, so it doesn't show what a full month looks like.
+
+GitHub's billing overview listed Copilot Free at $0.00 a month, with $0 in metered usage for December.
+
+![GitHub billing overview showing Copilot Free at $0.00 a month](../../assets/reviews/github-copilot-free-billing-overview.webp)
+
+I typed "write a function that adds two numbers" in `test.py`, and Copilot showed a grey suggestion on the next line.
+
+![VS Code with a grey Copilot suggestion in test.py on the free plan](../../assets/reviews/github-copilot-free-inline-suggestion-vscode.webp)
+
+Then I asked the chat the same thing. It reported "Completed 3 steps in 17s" and added an add function to `test.py`, with Keep and Undo buttons.
+
+![Copilot chat in VS Code on the free plan after adding a function](../../assets/reviews/github-copilot-free-agent-chat-result.webp)
+
+The Copilot status panel said "Copilot Free" with an Upgrade button. Credits showed 0% used and inline suggestions showed 2% used, both resetting on January 1 at 5:00 AM my time, which is 00:00 UTC. By my arithmetic, 2% of a 2,000-completion cap is about 40 completions, but the panel only shows a percentage.
+
+![Copilot usage panel in VS Code showing credits at 0 percent and inline suggestions at 2 percent](../../assets/reviews/github-copilot-free-usage-panel.webp)
+
+GitHub's compare table marks pull request review, file diff review, Copilot in the cloud and buying extra credits as unavailable on Free.
+
+![GitHub Copilot compare table showing code review and cloud features unavailable on Free](../../assets/reviews/github-copilot-free-code-review-cloud.webp)
+
+Two places on GitHub's page didn't agree when I checked. The Free plan card says "Haiku 4.5, GPT-5 mini, and more", but the model table I saw marks only Haiku 4.5 and Microsoft MAI Code 2 Flash as available on Free, and GitHub's billing docs say Free has auto model selection only. The Pro card lists access to third-party agents (Claude Code and Codex), but the compare table marks delegating tasks to third-party agents as unavailable on Pro. I didn't capture the model picker, so check both on your own account before you pay.
+
+![GitHub Copilot models table comparing what Free, Pro, Pro+ and Max can use](../../assets/reviews/github-copilot-free-models-table.webp)
 
 ## Monthly Cost Calculator: Three Real Usage Scenarios
 
@@ -122,21 +141,29 @@ The break-even math is simple. Pro costs $10 for $15 of credits, so overage turn
 
 ## Individual vs Business vs Enterprise Plans
 
-If you're deciding between an individual plan and a company plan, the main differences in Copilot pricing are control and billing. Business costs $19 per seat and includes 1,900 credits per user, while Enterprise costs $39 per seat and includes 3,900 per user. Both add organization policies, audit logs and centralized billing. When an organization assigns you a seat, your personal plan is cancelled automatically with a prorated refund.
+If you're deciding between an individual plan and a company plan, the main differences in Copilot pricing are control and billing. Business costs $19 per seat and includes 1,900 credits per user, while Enterprise costs $39 per seat and includes 3,900 per user. Both add organization policies, access and budget controls and centralized billing, and GitHub's plans page lists pooled credits shared across the organisation. When an organization assigns you a seat, your personal plan is cancelled automatically with a prorated refund.
+
+![GitHub Copilot plans page showing Business and Enterprise](../../assets/reviews/github-copilot-plans-business.webp)
+
+![GitHub Copilot compare table showing pooled usage for Business and Enterprise](../../assets/reviews/github-copilot-business-credits-pooled.webp)
+
+When I clicked Business, GitHub's checkout said Copilot plans "require a valid organization or enterprise", so a single developer can't buy it on a personal account.
+
+![GitHub checkout message saying Copilot plans require a valid organization or enterprise](../../assets/reviews/github-copilot-business-checkout-org-required.webp)
 
 ### How Much Does GitHub Copilot Enterprise Cost?
 
-Enterprise is $39 per seat per month, and it needs GitHub Enterprise Cloud, which is a separate subscription. A 10-seat Business team pays $190 a month. A 50-seat Enterprise team pays $1,950 a month for Copilot alone, before the GitHub Enterprise Cloud licenses. During the transition GitHub gave Business and Enterprise customers larger promotional credits, but those ended on August 31, 2026, so the included credits are now $19 and $39 per seat.
+Enterprise is $39 per seat per month, and it may also need GitHub Enterprise Cloud, which is a separate subscription. A 10-seat Business team pays $190 a month. A 50-seat Enterprise team pays $1,950 a month for Copilot alone, before any GitHub Enterprise Cloud licenses. During the transition GitHub gave Business and Enterprise customers larger promotional credits. Reports say those ended on August 31, 2026, and GitHub's plans page now shows $19 and $39 per user in base credits.
 
 ### Is Business or Enterprise Worth It?
 
-For a team that wants audit trails and central policy, Business is the sensible default. Enterprise makes sense when you need the full GitHub Enterprise Cloud feature set anyway. If you only need to give five developers autocomplete, individual Pro plans are cheaper and give you more credits per dollar.
+For a team that wants central policy and budget controls, Business is the sensible default. Enterprise makes sense when you need the full GitHub Enterprise Cloud feature set anyway. If you only need to give five developers autocomplete, individual Pro plans are cheaper and give you more credits per dollar.
 
 ## Copilot Student, Teacher and Open Source Access
 
 Copilot pricing drops to zero for verified students, verified teachers and maintainers of popular open-source projects. GitHub's [free access guide](https://docs.github.com/en/copilot/how-tos/manage-your-account/get-free-access-to-copilot-pro) explains the steps: open Copilot settings from your profile, and if you qualify there will be a button to claim access. Eligibility is rechecked every month, and you can't cancel a grant that was given to you this way.
 
-The student plan is not identical to paid Pro. GitHub's plans page says it includes unlimited completions and automatic model selection but excludes third-party agents. Student users have also complained that the credit allowance is very small, with one commenter quoting around 200 credits, or about $2. Treat that figure as user-reported. If you're in school and mostly want autocomplete, it's still excellent value for $0.
+The student plan is not identical to paid Pro. GitHub's plans page says it includes unlimited completions and automatic model selection but excludes third-party agents. GitHub's billing docs say the Student plan has an allowance of AI credits and auto model selection only. I couldn't find a published credit number, so I won't quote one. If you're in school and mostly want autocomplete, it's still excellent value for $0.
 
 ## Copilot Code Review Pricing
 
@@ -171,6 +198,8 @@ For a head-to-head view, our [Cursor vs GitHub Copilot comparison](/compare/curs
 ## Better Alternatives to Copilot
 
 If the Copilot pricing model doesn't suit you, there are two obvious directions. Cursor is the AI-first editor, and our [Cursor vs Claude Code comparison](/compare/cursor-vs-claude-code/) shows how it stacks up against terminal agents. Claude Code suits terminal-based agent work, and you can learn it from our [how to use Claude Code guide](/how-to/how-to-use-claude-code/). If you're weighing the Claude plans too, the [Claude pricing review](/reviews/claude-pricing-review/) covers what each tier costs. For more tools across categories, start from the [AI Tool Vise homepage](/).
+
+*What I didn't test: paid plans, the model picker on Free, code review, the CLI, the cloud agent, or a full month of use. My Free test was one short session in VS Code, and I checked prices on GitHub's plans page on December 30, 2026. GitHub changes plans, credits and model lists often, so confirm current details on [GitHub's plans page](https://github.com/features/copilot/plans) before you pay.*
 
 ## Affiliate Disclosure
 
