@@ -1,7 +1,8 @@
 ---
-title: "HeyGen vs Synthesia (2026): Which Is Better?"
-description: "HeyGen vs Synthesia compared for 2026: pricing, avatar realism, compliance, and Reddit sentiment — see which AI avatar tool fits your team."
+title: "HeyGen vs Synthesia 2026: Pricing and Free Plan Test"
+description: "HeyGen vs Synthesia in 2026: prices side by side, plus my free plan test of both. See watermarks, download limits, avatars and real team costs."
 pubDate: 2026-08-09
+updatedDate: 2026-12-29
 image:
   src: "../../assets/compare/heygen-vs-synthesia-comparison.webp"
   alt: "HeyGen vs Synthesia 2026 comparison overview"
@@ -16,170 +17,209 @@ tools:
     rating: 4.7
 faq:
   - question: "Is HeyGen or Synthesia better?"
-    answer: "Neither is universally better — they win at different jobs. HeyGen tends to be the stronger pick for avatar realism, creative flexibility, and pricing transparency. Synthesia tends to be the stronger pick for enterprise governance, structured editing, and language consistency at scale."
+    answer: "Neither wins everywhere. HeyGen's pricing page lists more avatars on its free plan (500+ against Synthesia's 9) and a wider language list on paid plans (175+). Synthesia's pricing page lists team features such as a shared credit pool, live collaboration and branching video, and its Starter plan includes MP4 downloads. Test your own script on both free plans first."
   - question: "Is HeyGen cheaper than Synthesia?"
-    answer: "At the entry level, both start around $29/month billed monthly, with Synthesia often slightly cheaper on annual billing. Real cost depends on usage: HeyGen meters by credits that drain faster on premium avatars, while Synthesia caps usage by video minutes that don't roll over."
-  - question: "Which has more realistic avatars, HeyGen or Synthesia?"
-    answer: "HeyGen generally leads on avatar realism, particularly with its newer Avatar IV model, which produces more lifelike motion and expression. Synthesia's avatars are strong and consistent for corporate use but prioritize on-brand reliability over maximum photorealism."
+    answer: "At the entry level they are close. HeyGen Creator is $29 a month ($24 yearly) with 600 credits. Synthesia Starter is $29 a month ($18 yearly) with 1,250 credits. Credits are not the same unit on both sites, so compare minutes of video, not credit counts. Above entry level, Synthesia Pro starts at $89 a month for 6,000 credits, while HeyGen Pro starts at $49 a month."
+  - question: "Which has the better free plan, HeyGen or Synthesia?"
+    answer: "In my test, both gave me one watermarked video and neither let me download it. HeyGen's pricing page lists 3 watermarked videos a month up to 1 minute each, but my account allowed 1. Synthesia's Basic plan lists 500 credits and 10 minutes of Studio video a month. HeyGen put its logo across the whole frame, and Synthesia put a small logo in the corner."
+  - question: "Can I download videos on the free plan of HeyGen or Synthesia?"
+    answer: "Not in my test. On HeyGen, clicking Download opened an upgrade pop-up for Creator and Pro. On Synthesia, it opened a pop-up marked Starter and above. Synthesia's compare table lists MP4 downloads from Starter up."
   - question: "Do HeyGen and Synthesia support video translation?"
-    answer: "Both support a wide range of languages. HeyGen treats lip-synced video translation as a core feature available on paid plans, while Synthesia's one-click translation is more limited by tier. For translating existing footage with lip-sync, HeyGen has the edge."
+    answer: "Yes, both list it. HeyGen's pricing page lists 175+ languages on Creator. Synthesia lists 140+ languages and voices on every plan, AI dubbing in 70+ languages with lip-sync on every plan, and 1-click translation on Team and above. I haven't tested either translation tool."
+  - question: "Which has more avatars, HeyGen or Synthesia?"
+    answer: "By the pricing pages, HeyGen lists 500+ presenters on Free. Synthesia lists 9 avatars on Basic, 125+ on Starter, 180+ on Pro and 240+ on Enterprise. Counts say nothing about quality, and I haven't rated realism."
   - question: "Are HeyGen and Synthesia HIPAA compliant?"
-    answer: "Neither platform has published HIPAA compliance documentation or offers a signed Business Associate Agreement as of 2026. Both hold SOC 2 Type II certification and support GDPR compliance, but that is not the same as HIPAA authorization for handling protected health information."
-  - question: "What does Reddit say about HeyGen vs Synthesia?"
-    answer: "There isn't one dominant Reddit thread that settles the debate. Discussion is scattered across smaller threads rather than a single consensus, with recurring themes of credit-system confusion around HeyGen and a general trust-and-safety framing around Synthesia for enterprise use."
-  - question: "Is HeyGen or Synthesia better for corporate training?"
-    answer: "Synthesia is generally the stronger choice for corporate training, thanks to its structured slide-style editor, broader enterprise governance tools, and consistency across long training libraries. HeyGen also supports SCORM and training features, notably at a lower plan tier, but its workflow is built more for creative and marketing use."
+    answer: "I haven't verified this for 2026, so check with each vendor. An earlier version of this page said neither offered a signed Business Associate Agreement. A search turned up a HeyGen post titled 'HeyGen is now HIPAA eligible', so that older statement may be out of date. Ask each vendor for current written documentation."
+  - question: "Which is better for corporate training, HeyGen or Synthesia?"
+    answer: "Both list training-style features. HeyGen's Business plan lists SCORM/LMS export and SAML/SSO. Synthesia lists SCORM export and SAML/SSO under Enterprise, and its Pro plan lists interactive CTA and branching. Synthesia's compare table lists no interactive quizzes on Basic, Starter or Pro. Your choice depends on the plan tier and your LMS."
+  - question: "How much does a team pay for HeyGen or Synthesia?"
+    answer: "HeyGen Business is $149 a month plus $20 per extra seat. By my arithmetic, a 25-person team pays $149 + 24 x $20 = $629 a month on monthly billing. Synthesia Team lists up to 5 team members, with a $99 list price. Larger teams go to Enterprise, which has no public price."
   - question: "Can I switch between HeyGen and Synthesia without losing content?"
-    answer: "Both platforms allow video downloads in standard formats like MP4, so finished videos transfer easily to any platform. Scripts can typically be exported and reused. The real migration cost is time — recreating templates, reassigning avatars, and rebuilding workflows — which usually takes a few weeks for an active team."
+    answer: "Finished videos can move if you can download them. HeyGen blocked downloads on my free account, and Synthesia lists MP4 downloads from Starter up. Scripts can be copied. The real cost of switching is rebuilding avatars, voices and templates, and I haven't tested that."
 draft: false
 ---
 
-Anyone shopping for an AI avatar video tool eventually lands on the same two names, and the HeyGen vs Synthesia question comes up constantly for good reason: both platforms turn a script into a presenter-led video without a camera, a studio, or an actor, but they're built for genuinely different jobs. HeyGen leans into creative flexibility, avatar realism, and volume — it's the tool most marketers and content creators reach for. Synthesia leans into structure, consistency, and enterprise governance — it's the default for corporate training and L&D teams. Both have real strengths, both have real limitations, and the right answer depends far more on your workflow than on which platform simply has more avatars. This guide walks through pricing, avatar quality, compliance, and what real users actually say, so you can make the call with the full picture instead of a features checklist. Browse our other guides from the [homepage](/) if you're comparing more than one tool this week.
+HeyGen and Synthesia both turn a script into a video with an AI presenter. I checked their pricing pages on December 27 to 29, 2026, and I ran a short script on both free plans. This page shows the prices, what each free plan did, and where I couldn't check a claim.
 
-## What Is HeyGen?
+## HeyGen vs Synthesia in Short
 
-HeyGen is an AI avatar video platform that generates presenter-led videos from a script, using either stock avatars or a custom digital twin built from a short video of yourself. It's built around speed and creative flexibility, with a scene-based editor, a large avatar and voice library, and features like face swap and talking photos that lean into marketing and social content rather than formal corporate video.
+- **Free plan:** I got 1 watermarked video on each, and I couldn't download either one.
+- **Entry paid plan:** HeyGen Creator is $29 a month ($24 yearly). Synthesia Starter is $29 a month ($18 yearly).
+- **Avatars:** HeyGen lists 500+ on Free. Synthesia lists 9 on Basic, 125+ on Starter and 180+ on Pro.
+- **Teams:** HeyGen Business is $149 plus $20 per extra seat. Synthesia Team is listed at $99 for up to 5 members.
 
-## What Is Synthesia?
+Prices are USD from each vendor's pricing page.
 
-Synthesia is an enterprise-focused AI video platform, founded in 2017, built around structured, on-brand video production for training, onboarding, and internal communications. Its editor works like a slide deck — familiar to anyone who's built a PowerPoint — and it prioritizes visual consistency across large content libraries over maximum avatar realism.
+## What Happened on Each Free Plan
 
-## HeyGen vs Synthesia at a Glance
+I used one free account on each tool. I didn't judge video quality. I only watched limits, watermarks and downloads.
 
-![HeyGen vs Synthesia 2026 comparison overview](../../assets/compare/heygen-vs-synthesia-comparison.webp)
-
-A quick side-by-side helps before getting into the details. Worth separating out here: some of these rows are verified specs pulled from each vendor's own pricing page (avatar counts, language counts, price), while realism and quality are genuinely subjective and based on reviewer consensus rather than a hard number — worth keeping that distinction in mind as you read comparison tables anywhere, not just this one.
-
-| Category | HeyGen | Synthesia |
+| What I checked | HeyGen (free account) | Synthesia (free account) |
 |---|---|---|
-| Founded | 2020 | 2017 |
-| Stock avatars | 100–700+ (varies by tier) | 240+ |
-| Languages | 175+ | 140–160+ |
-| Custom avatar cost | One-time fee, from around $99 | Add-on, roughly $1,000/year |
-| Entry paid plan | $29/month ($24/month annual) | $29/month ($18–22/month annual) |
-| SCORM export | Business plan and above | Enterprise only |
-| SSO | Business/Enterprise | Enterprise |
-| G2 rating | 4.8/5 | 4.7/5 |
-| Best for | Creators, marketers, social content | Enterprise L&D, compliance, training |
+| Free allowance | My account allowed 1 video. The pricing page says 3 a month. | Basic lists 500 credits and 10 minutes of Studio video a month. I made 1 video. |
+| Watermark | HeyGen logo repeated across the whole frame | Small Synthesia logo in the bottom-right corner |
+| Download | Blocked. Upgrade pop-up for Creator and Pro. | Blocked. Pop-up said "Starter+: Download your videos in MP4" |
+| Credits after the video | No credits charged in Usage & History | Account menu still showed 500 credits remaining |
+| Script limit | 210 characters on my account | My 172-character script went through. I didn't test a longer one. |
+| Render time | About 2 to 4 minutes, my rough estimate | Still at 18% a few minutes after I clicked Generate. Finished by about 15 minutes. |
 
-## HeyGen vs Synthesia for AI Avatars: Realism and Quality
+Treat the render times as rough. I used different accounts on different nights and didn't time them with a stopwatch.
 
-![HeyGen vs Synthesia AI avatar realism comparison](../../assets/compare/heygen-vs-synthesia-avatars.webp)
+### HeyGen's Free Plan
 
-This is where the two platforms genuinely diverge, and it's the single most-discussed factor in almost every HeyGen vs Synthesia comparison out there.
+HeyGen's pricing page lists 3 watermarked videos a month, up to 1 minute each. My account allowed one video, and the home screen then said "0 free videos left". The watermark was tiled across the whole frame, and Download opened an upgrade pop-up.
 
-HeyGen's newer avatar model, Avatar IV, produces noticeably more natural facial movement, subtler expressions, and more dynamic gestures than older avatar generations. Reviewers consistently describe HeyGen's output as more expressive, especially in short-form, close-up framing where personality and emotion carry the message — think social ads, sales outreach, or personal branding.
+![HeyGen free plan video with the watermark across the whole frame](../../assets/compare/heygen-free-plan-watermark.webp)
 
-Synthesia's avatars take a different approach entirely. They're built for consistency rather than maximum expressiveness, which matters more than it sounds like once you're producing dozens of training videos that all need to feel like they came from the same source. A slightly less expressive avatar that looks identical across 50 modules is often more useful for enterprise training than a more dynamic one that varies session to session.
+![HeyGen download pop-up asking free users to upgrade](../../assets/compare/heygen-free-download-upgrade-popup.webp)
 
-The honest takeaway: your average video length is a better predictor of which platform will look better in practice than either company's marketing claims. Short clips under 3 minutes tend to favor HeyGen's expressiveness. Longer training modules tend to favor Synthesia's stability.
+I wrote up the full HeyGen test in my [HeyGen pricing review](/reviews/heygen-pricing-review/). For the click-by-click steps, see [how to use HeyGen](/how-to/how-to-use-heygen/).
 
-## HeyGen vs Synthesia Features Compared
+### Synthesia's Free Plan
 
-Beyond avatars, a handful of feature differences show up again and again across real comparisons.
+I used Synthesia's script import and sent my script to the assistant, which is marked beta. It showed my script as one scene, with a style (Ember) and a delivery setting (Presentation) already chosen. I clicked Generate video.
 
-**Translation and localization.** HeyGen treats lip-synced video translation as a core, first-class feature — it re-times mouth movement to match the new language, available on paid plans across 175+ languages. Synthesia supports multilingual generation well too, but its focus leans more toward creating new on-brand videos in different languages rather than translating existing footage with matching lip movement.
+![Synthesia assistant screen with my script, style Ember and delivery Presentation](../../assets/compare/synthesia-free-script-assistant.webp)
 
-### Editor and Templates
+The video page showed "Preparing" at 18% a few minutes after I clicked Generate.
 
-The two editors feel genuinely different to use, and it's worth treating as its own decision point rather than a footnote. HeyGen's editor is scene-based and more flexible — it gives experienced users room to move quickly, but that same flexibility can feel like a lot to a first-time user. Synthesia's editor is deliberately slide-first: if you've ever built a PowerPoint deck, the layout will feel immediately familiar, which is part of why L&D and HR teams tend to pick it up faster with less onboarding.
+![Synthesia video page preparing the video at 18 percent](../../assets/compare/synthesia-free-render-progress.webp)
 
-Templates favor HeyGen by sheer volume, while Synthesia counters with a library of clonable example videos you can customize as a starting point rather than building from a blank scene.
+The finished video had a small Synthesia logo in the bottom-right corner.
 
-**Interactivity and assessments.** Synthesia includes quizzes and branching video from its Creator plan upward, which matters directly for e-learning use cases. HeyGen has closed some of this gap but doesn't offer built-in quizzes in the same way.
+![Synthesia free plan video with the Synthesia logo in the corner](../../assets/compare/synthesia-free-finished-watermark.webp)
 
-**Voice cloning.** HeyGen offers self-service voice cloning from a short audio sample on paid plans. Synthesia allows uploading pre-recorded audio for lip-sync but doesn't offer the same self-service cloning capability on public plans.
+Clicking Download opened a pop-up marked Starter+, about downloading your videos in MP4.
 
-## HeyGen vs Synthesia Pricing: What You'll Actually Pay
+![Synthesia download pop-up marked Starter plus](../../assets/compare/synthesia-free-download-upgrade-popup.webp)
 
-![HeyGen vs Synthesia pricing plans comparison](../../assets/compare/heygen-vs-synthesia-pricing.webp)
+After the video, the account menu still showed 500 credits remaining.
 
-Sticker price alone doesn't tell you much here, since the two platforms meter usage completely differently — HeyGen through a credit system, Synthesia through a minutes cap that doesn't roll over.
+![Synthesia account menu showing 500 credits remaining after the free video](../../assets/compare/synthesia-free-credits-after.webp)
+
+Synthesia's compare table lists MP4 downloads as unavailable on Basic and available on Starter and Pro. It lists SCORM export as unavailable on all three of those plans.
+
+![Synthesia compare table: MP4 downloads and SCORM export by plan](../../assets/compare/synthesia-compare-sharing-export.webp)
+
+## HeyGen vs Synthesia Pricing
 
 | Plan | HeyGen | Synthesia |
 |---|---|---|
-| Free | 3 videos/month, ~1 min each, watermark | 10 min/month or less depending on tier, watermark |
-| Entry paid | Creator: $29/month ($24/month annual) | Starter: $29/month ($18–22/month annual) |
-| Mid-tier | Pro: from $49/month | Creator: roughly $64–89/month |
-| Team/Business | Business: $149/month + $20/seat | Rolled into Enterprise |
-| Enterprise | Custom | Custom |
+| Free | $0. 3 watermarked videos a month, up to 1 minute each (page). My account allowed 1. | Basic, $0. 500 credits and 10 minutes of Studio video a month, Synthesia logo |
+| Entry paid | Creator: $29 a month, $24 yearly, 600 credits, 1080p, branding removed | Starter: $29 a month, $18 yearly ($216), 1,250 credits a month, no watermark, MP4 downloads |
+| Mid-tier | Pro: from $49 a month, $41 yearly, 1,000 credits at the entry tier, 4K | Pro: from $89 a month for 6,000 credits, up to $676 for 48,000 credits |
+| Team | Business: $149 a month, $119 yearly, 1,500 credits, extra seats $20 each | Team: $99 list, up to 5 members, shared credit pool |
+| Enterprise | Contact sales | "Let's talk", custom credits |
 
-### 12-Month Cost for a 25-Person Team
+![HeyGen pricing page on yearly billing](../../assets/compare/heygen-pricing-plans-yearly.webp)
 
-Team pricing is where the gap widens. A 25-person team on HeyGen's Business plan pays $149/month for the primary seat plus roughly $20/month for each additional seat — landing around $7,500/year before any add-ons. Synthesia doesn't publish Enterprise pricing, but based on third-party reports and vendor discussions, a comparable 25-person team typically lands somewhere between $15,000 and $25,000/year, depending on which enterprise features are included.
+![Synthesia pricing page on monthly billing](../../assets/compare/synthesia-pricing-monthly.webp)
 
-That gap is real, but it isn't the whole story. HeyGen's Creator plan gives you unlimited standard videos, but Avatar IV usage draws down a monthly credit pool — heavy users of the premium avatar model can burn through that allowance faster than expected. Synthesia's minute-based cap is simpler to budget against but doesn't roll over unused minutes month to month. If you've read our [HeyGen pricing and review](/reviews/heygen-pricing-review/) breakdown, this same credit-versus-cap tension is the central theme there too — it's worth understanding before committing to either platform's paid tier.
+### About Synthesia's New Year Offer
 
-## HeyGen vs Synthesia: Security, Compliance, and the HIPAA Gap
+When I checked, Synthesia was running a New Year offer that ended around January 11, 2027. It showed Pro from $19 for the first month. The yearly Pro prices on the page also looked discounted, and the discount was bigger on the small tiers than on the large ones. I don't know what the yearly price will be after the offer, so I used list prices in the tables. Check the page again after that date.
 
-Both platforms hold SOC 2 Type II certification and support GDPR compliance, and both offer SSO on their higher tiers. That's a solid baseline for most business use.
+### Credits Are Not Minutes
 
-Where it gets genuinely important — and where most comparisons only mention this in passing — is healthcare and financial services buyers specifically. As of 2026, neither HeyGen nor Synthesia has published HIPAA compliance documentation or offers a signed Business Associate Agreement on their public security pages. That matters a lot if your training or marketing content references patient workflows, medication protocols, or anything that could touch protected health information: SOC 2 and GDPR certifications don't substitute for a BAA, and processing PHI on a platform without one carries real regulatory exposure regardless of how secure the platform otherwise is. Organizations in regulated industries should request explicit compliance documentation directly from either vendor's sales team before any evaluation moves forward — don't rely on a comparison page (including this one) as a substitute for that conversation.
+Both sites now charge in credits, and a credit means something different on each. HeyGen lists credits per minute of output by video type in its help article. Synthesia gives estimates such as "about 150 minutes of Studio video a year" on Starter. I didn't convert one into the other. Work out the minutes you need, then look at each page.
 
-## Synthesia vs HeyGen: Which Is Better for Beginners and Small Teams?
+## Avatars and Languages
 
-For a first-time user, HeyGen tends to be the easier starting point. Its free plan gives you three complete videos a month with no credit card required, and most people can produce a polished avatar video within half an hour of signing up. Synthesia's free tier is more limited in minutes, which shortens how much you can explore before deciding whether to pay.
+| Feature | HeyGen (pricing page) | Synthesia (compare table) |
+|---|---|---|
+| Stock avatars | 500+ presenters on Free | 9 Basic, 125+ Starter, 180+ Pro, 240+ Enterprise |
+| Your own avatar | Custom video avatars: 1 Free, 5+ Business, 10+ Enterprise | Personal avatars: 3 Starter, 5 Pro. Studio avatars: paid add-on ($1,000 a year) |
+| Languages | 30+ on Free, 175+ on Creator | 140+ languages and voices on every plan |
+| Translation or dubbing | Listed under languages | AI dubbing in 70+ languages with lip-sync on every plan, 1-click translation on Team and above |
+| Voice cloning | One professional voice clone on Pro | Listed on Basic, Starter and Pro |
 
-That said, Synthesia's onboarding resources — a dedicated learning academy, dozens of clonable example videos, and structured tutorials — are genuinely strong if you'd rather follow a guided path than experiment freely. Small teams without a dedicated video person often find that structure valuable precisely because it reduces the guesswork.
+![Synthesia compare table: avatars, personal avatars and languages by plan](../../assets/compare/synthesia-compare-avatars.webp)
 
-## What Does Reddit Say About HeyGen vs Synthesia?
+I haven't compared realism. Counts and labels come from each vendor's own page. If avatar look matters to you, run your own script on both free plans and judge the output.
 
-Given how often "heygen vs synthesia reddit" comes up as a search itself, it's worth answering honestly rather than inventing a tidy consensus that doesn't exist. There isn't one dominant Reddit thread that settles this debate — discussion is scattered across smaller threads, comments on tool-recommendation posts, and passing mentions rather than a single authoritative comparison.
+## Features I Could Confirm
 
-What does surface consistently, though, tracks closely with what shows up in more formal reviews: people using HeyGen mention getting caught off guard by how fast credits disappear once they start using premium avatar features regularly, while people discussing Synthesia tend to frame it in trust-and-safety terms — a "safer" enterprise choice even when it costs more. Neither platform has an obviously dominant reputation on Reddit specifically; the sentiment mirrors what you'd find on G2 and Trustpilot rather than diverging from it.
+I only list what the pricing pages state.
+
+- **HeyGen:** 4K export on Pro, 60-minute videos on Business, and integrations with n8n, Make, HubSpot and Zapier on Business.
+- **Synthesia:** a ChatGPT plugin and a Claude connector on every plan, a branded share page and bulk personalization on Pro, and interactive CTA and branching on Pro only. Its compare table lists interactive quizzes as unavailable on Basic, Starter and Pro.
+- **Synthesia API:** listed on Pro, with up to 360 minutes of Studio video a year deducted from the plan's limits.
+- **Syren:** this is the name Synthesia's pricing page uses for a separate video tool with its own limits. For example, Basic lists Syren videos up to 3 minutes and Starter and Pro list up to 60. I didn't test Syren, so I don't describe how it works.
+
+I didn't open either editor in depth, so I can't compare the editors.
+
+![Synthesia compare table: seats and usage limits by plan](../../assets/compare/synthesia-compare-seats-usage.webp)
+
+## Team and Enterprise Cost
+
+**HeyGen.** Business is $149 a month, or $119 yearly, with 1,500 credits. Extra seats are $20 each. By my arithmetic, a five-person team pays $149 + 4 x $20 = $229 a month. A 25-person team pays $149 + 24 x $20 = $629 a month, or about $7,548 a year on monthly billing. I didn't see the seat price on yearly billing.
+
+**Synthesia.** Team is listed at $99 a month, or $63 a month on its yearly offer ($756 billed yearly) with 72,000 credits a year. The plan covers up to 5 team members, with unlimited guests, a shared credit pool, live collaboration and brand kits. Enterprise has no public price. It lists unlimited Studio minutes, SAML/SSO and SCIM, multiple workspaces, SCORM export and a customer success manager.
+
+A 25-person team on Synthesia would need Enterprise, so I can't give you a number. An earlier version of this page quoted a $15,000 to $25,000 range from third-party reports. I removed it because I can't source it.
+
+![Synthesia Team and Enterprise pricing](../../assets/compare/synthesia-team-enterprise-pricing.webp)
+
+## Security and Compliance
+
+I didn't verify either vendor's certifications for this update. The earlier version of this page said neither HeyGen nor Synthesia offered a signed Business Associate Agreement. A search turned up a HeyGen post titled "HeyGen is now HIPAA eligible", so that older statement may no longer be true. I haven't read its terms or which plans it covers.
+
+If you handle health or financial data, ask each vendor for current written documentation before you start. A good place to begin is HeyGen's [HIPAA post](https://www.heygen.com/blog/heygen-is-now-hipaa-eligible) and Synthesia's [security practices page](https://synthesia.io/legal/security-practices). Don't rely on a comparison page, including this one.
 
 ## HeyGen Pros and Cons
 
-**HeyGen pros:**
-- More expressive, realistic avatar motion, particularly with Avatar IV
-- Self-service voice cloning included on paid plans
-- Lower custom avatar cost, generally a one-time fee rather than a recurring add-on
-- Broader language coverage at 175+
-- Unlimited standard video output on paid plans
-- Genuinely free entry point with no credit card required
+**Pros**
+- A free plan listing 500+ presenters
+- Pro from $49 a month, below Synthesia Pro's $89 entry tier
+- 175+ languages on paid plans
+- SCORM/LMS export and SAML/SSO listed on Business, one tier below Enterprise
 
-**HeyGen cons:**
-- Credit-based pricing adds complexity, especially for premium avatar features
-- Per-seat costs scale quickly for teams above 10 users
-- No published HIPAA documentation
-- Editor's flexibility can feel like a steeper learning curve for first-time users
+**Cons**
+- Credit use varies by video type, so budgeting takes work
+- Free plan: logo across the whole frame, no download, a 210-character script limit on my account
+- Seats cost $20 each on Business
 
 ## Synthesia Pros and Cons
 
-**Synthesia pros:**
-- Consistent, on-brand avatar rendering across large video libraries
-- Slide-style editor with a low learning curve for non-technical teams
-- Built-in quizzes and branching video from the Creator plan
-- Strong onboarding resources, including a dedicated learning academy
-- Solid enterprise governance tools on higher tiers
+**Pros**
+- Starter at $18 a month yearly is cheaper than HeyGen Creator at $24
+- MP4 downloads and no watermark from Starter
+- Team plan with a shared credit pool, live collaboration and brand kits
+- Interactive CTA and branching on Pro
 
-**Synthesia cons:**
-- Custom avatar add-on costs significantly more per year than HeyGen's one-time fee
-- No self-service voice cloning on public plans
-- Minute-based usage caps that don't roll over
-- SCORM export and 1-click translation locked behind Enterprise pricing
-- Enterprise pricing isn't published, making budgeting harder upfront
+**Cons**
+- Only 9 avatars on the free plan
+- No public price for large teams
+- Credit plans with minute estimates, so it takes arithmetic to compare
+- The yearly price on small Pro tiers during the offer may not last
 
-## HeyGen vs Synthesia: Who Should Choose Which
+## Who Should Choose Which
 
-Pulling everything together, the decision mostly comes down to what you're actually making and who's making it.
+This is my reading of the pages, not a quality test.
 
-**Choose HeyGen if:**
-- You're a creator, marketer, or small team producing high-volume social or campaign content
-- Avatar realism and expressiveness matter more than perfect consistency
-- You want a lower, more predictable custom avatar cost
-- Multilingual reach across a broad language set is a priority
+**HeyGen may suit you if:**
+- You want to try many avatars on the free plan
+- You need a wide language list
+- You want a mid-tier plan at a lower entry price
 
-**Choose Synthesia if:**
-- You're producing corporate training, onboarding, or compliance content at scale
-- Your team already thinks in slides and wants a familiar, low-learning-curve editor
-- Built-in quizzes and structured e-learning features matter to your workflow
-- Enterprise governance and vendor-standard security are a procurement requirement
+**Synthesia may suit you if:**
+- You want the cheapest yearly entry plan with downloads and no watermark
+- You want a Team plan with shared credits and collaboration for up to 5 people
+- You want interactive branching on a mid-tier plan
 
-Neither platform is the wrong choice, and both offer genuine free plans worth testing before committing to either. Run the same script through both, see how the credit or minute math holds up against your real usage, and let the workflow — not the avatar count — make the final call.
+For either, run a short script on both free plans. Check the watermark, the download button and the render time against what you need.
 
-*This comparison reflects publicly available information and independent user feedback as of 2026. Pricing, features, and compliance certifications change periodically — always confirm current details directly with [HeyGen](https://www.heygen.com/pricing) and [Synthesia](https://www.synthesia.io/pricing) before subscribing. For more on either vendor's user sentiment, see their reviews on [G2's HeyGen page](https://www.g2.com/products/heygen/reviews) and [G2's Synthesia page](https://www.g2.com/products/synthesia/reviews). For guidance on healthcare-related compliance, see the [U.S. Department of Health and Human Services' overview of Business Associate Agreements](https://www.hhs.gov/hipaa/for-professionals/covered-entities/sample-business-associate-agreement-provisions/index.html).*
+## Sources for This Comparison
+
+- [HeyGen pricing page](https://www.heygen.com/pricing), screenshots on December 27, 2026
+- [Synthesia pricing page](https://www.synthesia.io/pricing), screenshots on December 28 and 29, 2026
+- [HeyGen: HeyGen is now HIPAA eligible](https://www.heygen.com/blog/heygen-is-now-hipaa-eligible), title only, not read in full
+- [Synthesia security practices](https://synthesia.io/legal/security-practices), not read in full
+
+The free plan results are from my own test accounts. Team cost figures are my arithmetic from the listed prices.
+
+*What I didn't test: paid plans on either tool, avatar and lip-sync quality, translation, the editors, Syren, or the APIs. I ran one video on each free plan, on different nights. Both vendors change prices, limits and promotions often. Confirm current details on [HeyGen](https://www.heygen.com/pricing) and [Synthesia](https://www.synthesia.io/pricing) before you subscribe.*
 
 ## Affiliate Disclosure
 
-This article may contain affiliate links. If you sign up for HeyGen, Synthesia, or another product through a link on this page, we may earn a commission at no extra cost to you. This helps support the research and testing that goes into guides like this one. Our opinions and recommendations are based on independent research and, where possible, hands-on use of each platform — affiliate relationships don't influence which products we cover or how we rate them.
+This article may contain affiliate links. If you sign up for HeyGen, Synthesia, or another product through a link on this page, we may earn a commission at no extra cost to you. This helps support the research and testing that goes into guides like this one. Our opinions and recommendations are based on independent research and, where possible, hands-on use of each platform. Affiliate relationships don't influence which products we cover or how we rate them.
